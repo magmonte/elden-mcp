@@ -13,6 +13,8 @@ O **Elden** é um conector remoto para pesquisar legislação e jurisprudência 
 
 ## Elden 1.2
 
+O acervo reunido pelo Elden passa de **50 milhões de registros**. A vetorização, que prepara os registros para a busca semântica, segue em andamento para parte do acervo.
+
 - **Normal (`modo="normal"`)** é o padrão em `pesquisa_juridica` e `buscar_fundamentacao`. Em buscas com reordenação por relevância, usa uma etapa adicional para ordenar os resultados.
 - **Flash (`modo="flash"`)** pula essa etapa e permite fazer uma triagem inicial.
 - **Fundamentação jurídica** reúne legislação, súmulas, temas e precedentes. Quando disponíveis, o panorama destaca julgados locais e contrários.

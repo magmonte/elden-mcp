@@ -2,6 +2,8 @@
 
 > O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` oferecem Normal, com reordenação por relevância quando aplicável, e Flash, que pula essa etapa. Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta. Estilos próprios e memória entre conversas estão nos planos pagos.
 
+> O acervo reunido passa de 50 milhões de registros. A preparação para a busca semântica ainda está em andamento para parte da coleção.
+
 ## Documentação Principal
 - [Visão Geral e Início Rápido](./README.md): Definição do Elden, arquitetura de conexão remota via MCP (https://elden.com.br/mcp), resumo do plano grátis permanente e tabela de compatibilidade.
 - [Planos, Preços e Comparativo de Mercado](./PLANOS.md): Detalhes do plano Grátis permanente (R$ 0, sem cartão, até 3 resultados/busca, 2 usos/5h de buscar_fundamentacao, estilo padrão e aviso automático pela IA ao atingir o limite), Essencial (R$ 29,90/mês, 5 estilos próprios inclusive via PDF, ferramentas estratégicas, adiantamento de janela, até 8 resultados/busca e memória de até 100 anotações), Profissional (R$ 69,90/mês, 20 estilos inclusive via PDF, até 15 resultados/busca e memória de 5.000 anotações) e Escritório.

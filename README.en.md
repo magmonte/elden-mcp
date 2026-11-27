@@ -6,6 +6,8 @@
 
 ## Elden 1.2
 
+Elden has assembled a collection of **more than 50 million records**. Preparing the remaining records for semantic search is still underway.
+
 - **Normal (`modo="normal"`)** is the default in `pesquisa_juridica` and `buscar_fundamentacao`. Searches that rerank results use a second relevance-scoring step.
 - **Flash (`modo="flash"`)** skips that step for initial triage.
 - **Legal research overview** brings together legislation, court summaries, leading decisions and precedents, with local and contrary precedents highlighted where available.
