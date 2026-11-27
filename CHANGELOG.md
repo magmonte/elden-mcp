@@ -4,6 +4,13 @@ Registro público de evolução do serviço MCP, acervo jurídico, modelos próp
 
 ---
 
+## [Não publicado] Elden 1.2
+
+- `pesquisa_juridica` e `buscar_fundamentacao` aceitam `modo="normal"` (padrão) e `modo="flash"` (sem a etapa adicional de reordenação por relevância).
+- O panorama de fundamentação organiza legislação, súmulas, temas e precedentes, incluindo julgados locais e contrários quando encontrados.
+
+---
+
 ## [v2.0.0] — 2026-11-19
 ### IAs Próprias Completas em Produção (Embedding + Rerank), Benchmarks e Patch de Precisão
 - **Arquitetura proprietária completa em produção:** Entra no ar o **modelo próprio de *embedding* jurídico do Elden**, operando em conjunto com o **modelo próprio de *rerank* jurídico** em dois estágios sobre mais de 11 milhões de acórdãos puros da base vetorial principal (dentro do acervo de 20M+ publicações oficiais), legislação federal, súmulas/temas vinculantes e doutrina.
