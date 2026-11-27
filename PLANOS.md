@@ -14,9 +14,9 @@ Todos os planos pagos são mensais, sem multa de cancelamento, com garantia lega
 | **Expiração** | **Não expira nunca** | Mensal (cancela quando quiser) | Mensal (cancela quando quiser) | Contrato B2B |
 | **Cartão de crédito para começar** | **Não exige** | Sim (Stripe) | Sim (Stripe) | Sob consulta |
 | **Leis, súmulas, temas e ementas** | Sim (até **3 resultados por busca**) | Sim (até **8 resultados por busca**) | **5× o uso do Essencial** (até **15 por busca**) | Uso em equipe (até **15 por busca**) |
-| **Super-ferramenta `buscar_fundamentacao`** | Degustação (**2 usos a cada 5h**, 2 por eixo) | **Liberada** (4 por eixo, dentro da cota) | **Liberada** (6 por eixo, dentro da cota) | **Liberada** (6 por eixo) |
+| **Super-ferramenta `buscar_fundamentacao`** | Degustação (**2 usos a cada 5h**, 3 por eixo) | **Liberada** (4 por eixo, dentro da cota) | **Liberada** (6 por eixo, dentro da cota) | **Liberada** (6 por eixo) |
 | **Ferramentas estratégicas e verificação literal** (`dossie_precedente`, `pesquisar_questao`, `conferir_transcricao`) | Não | **Sim** | **Sim** | **Sim** |
-| **Inteiro teor e leitura documental** | Somente ementas, súmulas, temas e leis | **Sim** | **Sim** | **Sim** |
+| **Inteiro teor dos acórdãos e votos (DJEN)** | Somente ementas, súmulas, temas e leis | **Sim** | **Sim** (até 15 resultados/busca) | **Sim** (até 15 resultados/busca) |
 | **Adiantamento de janela de 5h** | Não (IA avisa ao bater o limite e informa o horário de renovação) | **Sim** (até 2×/mês) | **Sim** (até 2×/mês) | **Sim** |
 | **Prioridade em horário de pico** | Padrão | Prioridade | **Prioridade máxima** | **Prioridade máxima** |
 | **Estilos de escrita próprios** | Estilo forense padrão (somente leitura) | **Até 5 estilos** (criar/editar, inclusive a partir de PDF seu) | **Até 20 estilos** (criar/editar, inclusive a partir de PDF seu) | Estilos da banca (até 50) |
