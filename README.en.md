@@ -8,8 +8,8 @@
 
 Elden has assembled a collection of **more than 50 million records**. Preparing the remaining records for semantic search is still underway.
 
-- **Normal (`modo="normal"`)** is the default in `pesquisa_juridica` and `buscar_fundamentacao`. Searches that rerank results use a second relevance-scoring step.
-- **Flash (`modo="flash"`)** skips that step for initial triage.
+- **Normal (`modo="normal"`)** is the default in `pesquisa_juridica` and `buscar_fundamentacao`. It delivers more precise results and more of what you need.
+- **Flash (`modo="flash"`)** is the fast option for initial triage.
 - **Legal research overview** brings together legislation, court summaries, leading decisions and precedents, with local and contrary precedents highlighted where available.
 
 See the [changelog](./CHANGELOG.md) and the [repository's release history](https://github.com/magmonte/elden-mcp/releases). Security and data handling are documented in [SECURITY.md](./SECURITY.md) and [PRIVACIDADE-LGPD.md](./PRIVACIDADE-LGPD.md).

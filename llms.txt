@@ -1,6 +1,6 @@
 # Elden
 
-> O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` oferecem Normal, com reordenação por relevância quando aplicável, e Flash, que pula essa etapa. Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta. Estilos próprios e memória entre conversas estão nos planos pagos.
+> O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` oferecem Normal, que apresenta resultados mais precisos e entrega mais do que é necessário, e Flash, a opção rápida para triagem inicial. Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta. Estilos próprios e memória entre conversas estão nos planos pagos.
 
 > O acervo reunido passa de 50 milhões de registros. A preparação para a busca semântica ainda está em andamento para parte da coleção.
 
