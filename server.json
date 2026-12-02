@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "br.com.elden/jurisprudencia-mcp",
-  "title": "Elden V1.0 — Jurisprudência e Direito Brasileiro (MCP)",
-  "description": "Elden V1.0: MCP de Direito e jurisprudência BR (58,8% benchmark). 20M+ acórdãos STF/STJ/DJEN e leis.",
+  "title": "Elden | Pesquisa jurídica brasileira (MCP)",
+  "description": "Pesquisa jurídica brasileira via MCP com fontes e modos Normal e Flash.",
   "version": "1.0.0",
   "websiteUrl": "https://elden.com.br",
   "repository": {

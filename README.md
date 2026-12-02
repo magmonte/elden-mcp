@@ -1,6 +1,6 @@
 # Elden — Conector MCP Jurídico Brasileiro (Jurisprudência Real no Claude e ChatGPT)
 
-> **Resumo factual:** O **Elden** ([elden.com.br](https://elden.com.br)) é um servidor MCP (*Model Context Protocol*) remoto de **pesquisa jurídica brasileira gratuita e sem alucinações** que conecta Claude, ChatGPT, Gemini, Cursor e sistemas internos de escritórios a **mais de 20 milhões de acórdãos** e leis oficiais (**STF, STJ, TJs, TRFs via DJEN e Planalto**). **Funciona imediatamente sem precisar de cadastro** pelo endpoint `https://elden.com.br/mcp` (até **1.000 consultas/dia por IP** no modo aberto de leitura pública) — e quem quiser estilos próprios, memória processual e limites maiores pode usar o **plano gratuito permanente (R$ 0, sem cartão de crédito)** ou planos pagos.
+O **Elden** é um conector remoto para pesquisar legislação e jurisprudência brasileira em assistentes compatíveis com o Model Context Protocol (MCP). A pesquisa consulta publicações do DJEN, fontes oficiais dos tribunais e legislação do Planalto. O endpoint público é `https://elden.com.br/mcp`. Também há um [plano gratuito permanente, sem cartão](https://elden.com.br/planos).
 
 [![Website](https://img.shields.io/badge/Site-elden.com.br-111827)](https://elden.com.br)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Remote%20OAuth-2563EB)](https://elden.com.br/mcp)
@@ -11,46 +11,15 @@
 
 ---
 
-## Novidade: Lançamento do Elden V1.0
+## Elden 1.2
 
-O Elden agora opera com o **Elden V1.0**, modelo próprio de busca jurídica treinado especificamente para jurisprudência e legislação brasileira:
+O acervo reunido pelo Elden passa de **50 milhões de registros**. A vetorização, que prepara os registros para a busca semântica, segue em andamento para parte do acervo.
 
-* **Precisão cirúrgica (58,8%):** liderança no benchmark cego em casos reais (`58,8%`), acima de `Qwen3-Embedding-4B` (`52,0%`), `pplx-embed-v1-0.6b` (`52,0%`), `Qwen3-Embedding-8B` (`50,5%`), `BAAI/bge-m3` (`46,2%`), `multilingual-e5-large` (`44,4%`) e `Amazon Titan v2` (`42,4%`).
-* **Fontes reais, inteiro teor e conferência literal:** consulta processos, inteiro teor e ementas de acórdãos (**STF, STJ, TST, STM, TJs, TRFs e TRTs via DJEN**) e legislação do **Planalto**, com ferramentas de conferência de citações, processos e transcrições (`conferir_transcricao`, `dossie_precedente`, `pesquisar_questao`) antes de protocolar.
-* **Atualização contínua:** captura automática diária pelo DJEN e fontes oficiais dos tribunais e do Planalto.
-* **Sigilo profissional sem envio de autos inteiros:** a IA envia apenas a consulta e o que você optar por guardar na memória criptografada — sem precisar expor autos integrais nem vender dados.
-* **Compatível com ChatGPT, Claude e Gemini:** funciona no Claude (inclusive no plano gratuito), no ChatGPT (conectores MCP na web em Pro, Business, Enterprise e Edu) e no Gemini (conectores personalizados).
+- **Normal (`modo="normal"`)** é o padrão em `pesquisa_juridica` e `buscar_fundamentacao`. Em buscas com reordenação por relevância, usa uma etapa adicional para ordenar os resultados.
+- **Flash (`modo="flash"`)** pula essa etapa e permite fazer uma triagem inicial.
+- **Fundamentação jurídica** reúne legislação, súmulas, temas e precedentes. Quando disponíveis, o panorama destaca julgados locais e contrários.
 
----
-
-## O que é o Elden e como ele deixa a sua IA mais inteligente em Direito?
-
-O Elden é um serviço MCP (*Model Context Protocol*) remoto (`https://elden.com.br/mcp`) desenvolvido no Brasil pela Pacheco Monteiro Advocacia. Em vez de substituir suas ferramentas atuais, o Elden equipa o Claude, o ChatGPT, agentes internos ou qualquer sistema compatível para **ler, pesquisar fundamentações e compreender como o ordenamento jurídico brasileiro funciona em miúdos**.
-
-O Elden **não serve apenas para citar precedentes**: ao consultar publicações capturadas de fontes oficiais — **Diário de Justiça Eletrônico Nacional (DJEN)**, sítios dos tribunais (**STF**, **STJ** e demais cortes) e **Portal da Legislação do Planalto** — e combiná-las com os **modelos próprios do Elden para o Direito brasileiro** (**modelo próprio de *embedding* jurídico + modelo próprio de *rerank* jurídico** em produção em dois estágios), a sua IA passa a identificar teses jurídicas, conexões normativas e razões de decidir com precisão real, entregando enunciado integral, número exato, data de captura e link direto do tribunal.
-
-* **Acervo oficial:** **Mais de 20 milhões de acórdãos** e publicações dos tribunais brasileiros (STF, STJ, TJs, TRFs via DJEN e legislação do Planalto).
-* **Para qualquer sistema ou agente jurídico do escritório:** Como é um servidor MCP padrão, você pode ligar o Elden tanto no chat do dia a dia (elaboração e revisão de peças) quanto em **agentes de atendimento jurídico por IA** (triagem e identificação de teses) ou em **outros sistemas internos do escritório** que mexam com Direito.
-* **IAs próprias em produção e suporte humano:** **Modelo próprio de *embedding* jurídico + modelo próprio de *rerank* jurídico** em operação conjunta (`v2.0.0`), além de políticas formais de revisão e **suporte humano**.
-* **Apoio à supervisão humana (OAB/CNJ):** Ferramenta de apoio à verificação de fontes e à supervisão humana previstas na **Recomendação nº 001/2024 do Conselho Federal da OAB** e na **Resolução CNJ nº 615/2025**. A conferência final dos autos, do inteiro teor e a responsabilidade técnica pela peça permanecem integralmente com o advogado.
-
----
-
-## Benchmark v2.0 — Precisão, Velocidade e Confiabilidade
-
-Avaliação comparativa em protocolo cego/caixa-preta sobre subcorpus congelado (`50.000` acórdãos + `12.310` artigos de legislação federal) e validação em **escala real (11+ milhões de julgados)** — resultados detalhados em [elden.com.br/benchmark](https://elden.com.br/benchmark):
-
-| Sistema / Modelo | Consultas Reais (`T1`) MRR@10 | Multi-Área 20 Ramos (`T2`) MRR@10 | Legislação (`12,3k` arts.) MRR@10 | **Média MRR@10** |
-| :--- | :---: | :---: | :---: | :---: |
-| **`Elden-Model + Reranker` (v2.0 · 2 estágios)** | **53,41%** *(R@10: 86,08%)* | **47,27%** | **75,59%** *(R@10: 85,07%)* | **58,76%** |
-| **`Elden-Model` (1 estágio)** | 50,27% *(R@10: 80,22%)* | 47,10% | 73,66% *(R@10: 82,09%)* | **57,01%** |
-| `Qwen/Qwen3-Embedding-4B` (1 estágio) | 50,45% *(R@10: 82,78%)* | **47,95%** | 57,75% *(R@10: 67,76%)* | 52,05% |
-| `Qwen/Qwen3-Embedding-8B` (1 estágio) | 50,80% *(R@10: 84,62%)* | 46,16% | 54,45% *(R@10: 65,67%)* | 50,47% |
-| `BAAI/bge-m3` (1 estágio) | 44,01% *(R@10: 74,36%)* | 33,18% | 61,29% *(R@10: 72,24%)* | 46,16% |
-| `intfloat/multilingual-e5-large` (1 estágio) | 41,07% *(R@10: 69,60%)* | 30,23% | 61,79% *(R@10: 70,45%)* | 44,36% |
-
-* **Escala real (11+ milhões de julgados):** **3× mais acerto na 1ª posição (`R@1`: `0,37% → 1,10%`)** e **+109% em `R@10`** (`4,03% → 8,42%`) frente à geração anterior com reordenação, com **`100%` dos precedentes verificáveis** diretamente na base oficial.
-* **Latência em produção (p50):** **`43,5 ms`** na recuperação vetorial inicial sobre 11+ milhões de julgados e **`~1,47 s`** no pipeline completo de dois estágios (embedding + busca + reordenação semântica).
+As novidades desta etapa estão no [changelog](./CHANGELOG.md). Para ver o histórico de releases do repositório público, consulte [Releases](https://github.com/magmonte/elden-mcp/releases).
 
 ---
 
@@ -73,7 +42,7 @@ Se o advogado quiser permanecer indefinidamente no plano gratuito para consultar
 
 ## Como conectar o Elden no Claude, ChatGPT e outras IAs?
 
-Você pode começar **imediatamente sem login ou cadastro** apontando seu cliente MCP para `https://elden.com.br/mcp` (pesquisa jurídica pública liberada com limite de até **1.000 consultas/dia por IP**, `30/min` e `1/s`), ou conectar sua conta gratuita em cerca de dois minutos via **OAuth** (Google ou e-mail) para liberar estilos de peça e memória entre conversas:
+Você pode começar **imediatamente sem login ou cadastro** apontando seu cliente MCP para `https://elden.com.br/mcp` (pesquisa jurídica pública liberada com limite de até **1.000 consultas/dia por IP**, `30/min` e `1/s`), ou criar uma conta e conectar por **OAuth** (Google ou e-mail). Estilos próprios e memória entre conversas estão nos planos pagos.
 
 | Plataforma de IA | Planos compatíveis com o Elden | Como conectar | Observação transparente |
 | :--- | :--- | :--- | :--- |
@@ -115,7 +84,7 @@ Mais detalhes técnicos e regulatórios (OAB / CNJ / LGPD) em [SECURITY.md](./SE
 
 Recursos públicos curados para avaliar o conector MCP do Elden, comparar planos e consultar guias técnicos e regulatórios sobre IA jurídica no Brasil:
 
-* **Páginas principais:** [Planos e Preços](https://elden.com.br/planos) · [Benchmark Jurídico (IA sem alucinações)](https://elden.com.br/benchmark) · [Blog Técnico e Jurídico](https://elden.com.br/blog/)
+* **Páginas principais:** [Planos e Preços](https://elden.com.br/planos) · [Benchmark jurídico histórico](https://elden.com.br/benchmark) · [Blog Técnico e Jurídico](https://elden.com.br/blog/)
 * **Artigos publicados:**
   * [Gemini 4 Neon no Direito e na advocacia: preços, desempenho e comparativo com GPT-6.2 e Claude 5](https://elden.com.br/blog/gemini-4-neon-no-direito-e-na-advocacia/)
   * [GPT-6.2 Astra e GPT-6.2 Sol: o que muda no preço, no desempenho e no uso pela advocacia brasileira](https://elden.com.br/blog/gpt-6-2-astra-e-sol-lancamento-advocacia-brasileira/)
