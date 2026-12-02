@@ -4,10 +4,10 @@ Registro público de evolução do serviço MCP, acervo jurídico, modelos próp
 
 ---
 
-## [Não publicado] Elden 1.2
+## [v2.1.0] — 2026-12-02
+### Elden 1.2
 
 - O acervo reunido passa de 50 milhões de registros, com vetorização em andamento para parte da coleção.
-
 - `pesquisa_juridica` e `buscar_fundamentacao` aceitam `modo="normal"` (padrão) e `modo="flash"` (sem a etapa adicional de reordenação por relevância).
 - O panorama de fundamentação organiza legislação, súmulas, temas e precedentes, incluindo julgados locais e contrários quando encontrados.
 
