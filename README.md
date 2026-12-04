@@ -25,20 +25,20 @@ As novidades desta etapa estão no [changelog](./CHANGELOG.md). Para ver o hist�
 
 ## Benchmark jurídico (Elden 1.2 e Elden 1.2 Flash)
 
-Comparação cega usando exatamente as mesmas consultas e documentos (**50.000 acórdãos**, **12.310 artigos de lei federal** e **1.431 consultas jurídicas**), com medição de velocidade em fatia congelada (`5.000` acórdãos, `1.000` artigos e `273` consultas) na **mesma GPU dedicada**:
+Comparação cega usando exatamente as mesmas consultas e documentos (**dezenas de milhares de acórdãos, leis e consultas jurídicas brasileiras**), com medição de velocidade em lote congelado (**milhares de acórdãos e centenas de consultas jurídicas**):
 
-| Modelo | Precisão Geral (MRR@10) | Acerto no Top 10 | Velocidade (mesma GPU) |
+| Modelo | Precisão Geral (MRR@10) | Acerto no Top 10 | Velocidade (mesmo lote) |
 | :--- | :---: | :---: | :---: |
 | **Elden 1.2** | **64,63%** | **79,20%** | 582,4 s |
 | **Elden 1.2 Flash** | **62,39%** | **78,17%** | **200,2 s** (`6,6×` vs Qwen3-4B) |
 | `Qwen3-Embedding-4B` | 52,05% | 69,72% | 1.312,8 s |
 | `pplx-embed-v1-0.6b` | 51,99% | 71,04% | 754,6 s |
-| `Qwen3-Embedding-8B` | 50,47% | 69,10% | Excede memória da GPU |
+| `Qwen3-Embedding-8B` | 50,47% | 69,10% | — |
 | `BAAI/bge-m3` | 46,16% | 63,65% | 125,2 s |
 | `multilingual-e5-large` | 44,36% | 60,70% | 113,2 s |
-| `Amazon Titan v2` | 42,40% | 60,58% | API externa |
+| `Amazon Titan v2` | 42,40% | 60,58% | 62,5 s (API) |
 
-Veja os detalhes por categoria (Acórdãos T1, 20 áreas do Direito T2 e Legislação) em [elden.com.br/benchmark](https://elden.com.br/benchmark).
+Elden e modelos abertos avaliados no mesmo ambiente; Amazon Titan v2 avaliado via API oficial no mesmo lote. Veja os detalhes por categoria (Acórdãos, Áreas do Direito e Legislação) em [elden.com.br/benchmark](https://elden.com.br/benchmark).
 
 ---
 
@@ -51,9 +51,9 @@ Se o advogado quiser permanecer indefinidamente no plano gratuito para consultar
 | Plano | Preço | Expiração / Cartão | Principais entregas |
 | :--- | :--- | :--- | :--- |
 | **Grátis** | **R$ 0 / mês** | **Não expira nunca** · Sem cartão | **Elden 1.2 Flash**; até **3 resultados por busca**; degustação de **`buscar_fundamentacao` (2 usos / 5h)**; estilo forense padrão (somente leitura); histórico de **7 dias**; janelas de 5h e semanais (a própria IA avisa ao bater o limite). |
-| **Essencial** | **R$ 29,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota); **`buscar_fundamentacao` liberado**, `dossie_precedente`, `pesquisar_questao` e `conferir_transcricao`; até **8 resultados/busca**; adiantamento de limite; **5 estilos de escrita próprios** (criar/editar, inclusive a partir de PDF seu); **memória entre conversas (até 100 anotações)**; histórico de **30 dias**. |
-| **Profissional** | **R$ 69,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal** + **Flash** (metade da cota); todas as ferramentas sem trava e até **15 resultados/busca**; **5× o uso do Essencial**; adiantamento de limite e prioridade máxima; **memória ampla (até 5.000 anotações)**; **20 estilos de escrita próprios** (inclusive a partir de PDF seu); histórico de **12 meses**. |
-| **Escritório** | Sob consulta | B2B · Gestão por administrador | **Elden 1.2 Normal** + **Flash** (metade da cota); memória compartilhada (até 20.000 anotações), até 50 estilos da banca e gerenciamento de membros pelo administrador. |
+| **Essencial** | **R$ 29,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal + Flash** (Flash gasta metade da cota); **`buscar_fundamentacao` liberado**, `dossie_precedente`, `pesquisar_questao` e `conferir_transcricao`; até **8 resultados/busca**; adiantamento de limite; **5 estilos de escrita próprios** (criar/editar, inclusive a partir de PDF seu); **memória entre conversas (até 100 anotações)**; histórico de **30 dias**. |
+| **Profissional** | **R$ 69,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal + Flash** (Flash gasta metade da cota); todas as ferramentas sem trava e até **15 resultados/busca**; **5× o uso do Essencial**; adiantamento de limite e prioridade máxima; **memória ampla (até 5.000 anotações)**; **20 estilos de escrita próprios** (inclusive a partir de PDF seu); histórico de **12 meses**. |
+| **Escritório** | Sob consulta | B2B · Gestão por administrador | **Elden 1.2 Normal + Flash** (Flash gasta metade da cota); memória compartilhada (até 20.000 anotações), até 50 estilos da banca e gerenciamento de membros pelo administrador. |
 
 > Veja o comparativo completo frente ao Jusbrasil (Jus IA), Jurídico AI, JurisHand e Turivius em [PLANOS.md](./PLANOS.md).
 

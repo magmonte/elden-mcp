@@ -13,7 +13,7 @@ Todos os planos pagos são mensais, sem multa de cancelamento, com gestão diret
 | **Preço** | **R$ 0 / mês** | **R$ 29,90 / mês** | **R$ 69,90 / mês** | **Sob consulta** |
 | **Expiração** | **Não expira nunca** | Mensal (cancela online em `/conta`) | Mensal (cancela online em `/conta`) | Contrato B2B |
 | **Cartão de crédito para começar** | **Não exige** | Sim | Sim | Sob consulta |
-| **Modelos de busca jurídica** | **Elden 1.2 Flash** (triagem rápida) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota) | **Elden 1.2 Normal** + **Flash** (metade da cota) |
+| **Modelos de busca jurídica** | **Elden 1.2 Flash** (triagem rápida) | **Elden 1.2 Normal + Flash** (Flash em meia cota) | **Elden 1.2 Normal + Flash** (Flash em meia cota) | **Elden 1.2 Normal + Flash** (Flash em meia cota) |
 | **Leis, súmulas, temas e ementas** | Sim (até **3 resultados por busca**) | Sim (até **8 resultados por busca**) | **5× o uso do Essencial** (até **15 por busca**) | Uso em equipe (até **15 por busca**) |
 | **Super-ferramenta `buscar_fundamentacao`** | Degustação (**2 usos a cada 5h**, 3 por eixo) | **Liberada** (4 por eixo, dentro da cota) | **Liberada** (6 por eixo, dentro da cota) | **Liberada** (6 por eixo) |
 | **Ferramentas estratégicas e verificação literal** (`dossie_precedente`, `pesquisar_questao`, `conferir_transcricao`) | Não | **Sim** | **Sim** | **Sim** |
