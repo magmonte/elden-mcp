@@ -16,24 +16,24 @@ See the [changelog](./CHANGELOG.md) and the [repository's release history](https
 
 ## Legal Benchmark (Elden 1.2 & Elden 1.2 Flash)
 
-Blind head-to-head evaluation on the same queries and documents (**50,000 court rulings**, **12,310 federal statute articles**, and **1,431 legal queries**), plus wall-clock speed on the **same dedicated GPU** over a frozen slice (`5,000` rulings, `1,000` articles, `273` queries):
+Blind head-to-head evaluation on the same queries and documents (**tens of thousands of court rulings, statutes, and legal queries**), plus wall-clock speed on a frozen batch (**thousands of court rulings and hundreds of legal queries**):
 
-| Model | Overall Precision (MRR@10) | Top-10 Hit Rate | Speed (same GPU) |
+| Model | Overall Precision (MRR@10) | Top-10 Hit Rate | Speed (same batch) |
 | :--- | :---: | :---: | :---: |
 | **Elden 1.2** | **64.63%** | **79.20%** | 582.4 s |
 | **Elden 1.2 Flash** | **62.39%** | **78.17%** | **200.2 s** (`6.6×` vs Qwen3-4B) |
 | `Qwen3-Embedding-4B` | 52.05% | 69.72% | 1,312.8 s |
 | `pplx-embed-v1-0.6b` | 51.99% | 71.04% | 754.6 s |
-| `Qwen3-Embedding-8B` | 50.47% | 69.10% | Exceeds GPU memory |
+| `Qwen3-Embedding-8B` | 50.47% | 69.10% | — |
 | `BAAI/bge-m3` | 46.16% | 63.65% | 125.2 s |
 | `multilingual-e5-large` | 44.36% | 60.70% | 113.2 s |
-| `Amazon Titan v2` | 42.40% | 60.58% | External API |
+| `Amazon Titan v2` | 42.40% | 60.58% | 62.5 s (API) |
 
-Full per-category breakdown (Case Law T1, 20 Legal Areas T2, Federal Statutes) at [elden.com.br/benchmark](https://elden.com.br/benchmark).
+Elden and open models evaluated in the same environment; Amazon Titan v2 evaluated via official API on the same batch. Full per-category breakdown (Case Law, Legal Areas, Federal Statutes) at [elden.com.br/benchmark](https://elden.com.br/benchmark).
 
 ---
 
-- **Permanent Free Tier:** Not a limited-time trial. Runs on **Elden 1.2 Flash**, with quotas resetting in **5-hour rolling windows and weekly cycles** (up to 3 results per search, standard read-only briefing style, and 2 uses per 5h of the unified `buscar_fundamentacao` tool; the AI notifies the user upon hitting the cap). Paid plans — **Essencial** (R$ 29.90/month: **Elden 1.2 Normal** + **Flash at half quota**, 5 custom writing styles including from your PDFs, strategy/verification tools, limit advances, up to 8 results/search, and **100 cross-conversation memory notes**) and **Profissional** (R$ 69.90/month: **Elden 1.2 Normal** + **Flash at half quota**, 5x quota, 20 custom styles including from your PDFs, up to 15 results/search, and up to **5,000 memory notes**) — include self-serve online cancellation at [elden.com.br/conta](https://elden.com.br/conta).
+- **Permanent Free Tier:** Not a limited-time trial. Runs on **Elden 1.2 Flash**, with quotas resetting in **5-hour rolling windows and weekly cycles** (up to 3 results per search, standard read-only briefing style, and 2 uses per 5h of the unified `buscar_fundamentacao` tool; the AI notifies the user upon hitting the cap). Paid plans — **Essencial** (R$ 29.90/month: **Elden 1.2 Normal + Flash** with Flash at half quota, 5 custom writing styles including from your PDFs, strategy/verification tools, limit advances, up to 8 results/search, and **100 cross-conversation memory notes**) and **Profissional** (R$ 69.90/month: **Elden 1.2 Normal + Flash** with Flash at half quota, 5x quota, 20 custom styles including from your PDFs, up to 15 results/search, and up to **5,000 memory notes**) — include self-serve online cancellation at [elden.com.br/conta](https://elden.com.br/conta).
 
 ---
 

@@ -11,15 +11,15 @@
 - [Privacidade, LGPD e Conformidade OAB/CNJ](./PRIVACIDADE-LGPD.md): Política de minimização de dados (não requer envio de autos integrais), identificação do controlador LGPD e alinhamento à Recomendação CFOAB nº 001/2024 e Resolução CNJ nº 615/2025.
 
 ## Benchmark Jurídico (Elden 1.2)
-Avaliação cega em decisões judiciais e legislação brasileira (precisão MRR@10 média em 50 mil acórdãos, 12,3 mil artigos de lei e 1.431 consultas; velocidade medida na mesma GPU dedicada):
+Avaliação cega em decisões judiciais e legislação brasileira (dezenas de milhares de acórdãos, leis e consultas na precisão MRR@10; velocidade medida no mesmo lote congelado com milhares de acórdãos e centenas de consultas):
 - Elden 1.2: 64,63% de precisão · 79,20% Top 10 (582,4s)
 - Elden 1.2 Flash: 62,39% de precisão · 78,17% Top 10 (200,2s · 6,6x mais rápido que Qwen3-4B)
 - Qwen3-Embedding-4B: 52,05% (1.312,8s)
 - pplx-embed-v1-0.6b: 51,99% (754,6s)
-- Qwen3-Embedding-8B: 50,47% (excede memória da GPU)
+- Qwen3-Embedding-8B: 50,47%
 - BAAI/bge-m3: 46,16% (125,2s)
 - multilingual-e5-large: 44,36% (113,2s)
-- Amazon Titan v2: 42,40% (API externa)
+- Amazon Titan v2: 42,40% (62,5s via API)
 
 ## Configuração Técnica e Versão em Inglês
 - [Manifesto MCP Registry (server.json)](./server.json): Metadados oficiais de servidor MCP remoto para indexação em diretórios e registries.
@@ -29,7 +29,7 @@ Avaliação cega em decisões judiciais e legislação brasileira (precisão MRR
 ## Site Oficial (elden.com.br)
 - [Página Inicial do Elden](https://elden.com.br/): Apresentação comercial, contador atualizado do acervo jurídico, benchmark e acesso rápido aos planos.
 - [Planos e Preços](https://elden.com.br/planos): Detalhamento dos planos Grátis permanente, Essencial, Profissional e Escritório com garantia de 7 dias e cancelamento online.
-- [Benchmark Elden 1.2](https://elden.com.br/benchmark): Resultados comparativos completos em acórdãos, 20 áreas do Direito, legislação, Top 10 e velocidade na mesma GPU.
+- [Benchmark Elden 1.2](https://elden.com.br/benchmark): Resultados comparativos completos em acórdãos, múltiplas áreas do Direito, legislação, Top 10 e velocidade no mesmo lote.
 - [Criar Conta e Conectar](https://elden.com.br/criar-conta): Fluxo de onboarding OAuth gratuito (sem cartão) com botão de 1 clique para Claude.
 - [Blog Jurídico e Técnico](https://elden.com.br/blog/): Artigos sobre jurisprudência inventada por IA, multas processuais, Recomendação OAB 001/2024 e Resolução CNJ 615/2025.
 - [Termos de Uso](https://elden.com.br/termos) e [Política de Privacidade](https://elden.com.br/privacidade): Documentos legais e de conformidade LGPD.
