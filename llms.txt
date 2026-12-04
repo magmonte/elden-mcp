@@ -1,14 +1,25 @@
 # Elden
 
-> O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` oferecem Normal, que apresenta resultados mais precisos e entrega mais do que é necessário, e Flash, a opção rápida para triagem inicial. Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta. Estilos próprios e memória entre conversas estão nos planos pagos.
+> O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` contam com o **Elden 1.2 Normal** (máxima precisão, exclusivo dos planos pagos) e o **Elden 1.2 Flash** (opção rápida para triagem inicial, disponível em todos os planos e consumindo metade da cota nos planos pagos). Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta; estilos próprios e memória entre conversas estão nos planos pagos, com cancelamento online em `/conta`.
 
-> O acervo reunido passa de 50 milhões de registros. A preparação para a busca semântica ainda está em andamento para parte da coleção.
+> O acervo reunido passa de 50 milhões de registros. A preparação inteligente do acervo segue em andamento para parte da coleção.
 
 ## Documentação Principal
-- [Visão Geral e Início Rápido](./README.md): Definição do Elden, arquitetura de conexão remota via MCP (https://elden.com.br/mcp), resumo do plano grátis permanente e tabela de compatibilidade.
-- [Planos, Preços e Comparativo de Mercado](./PLANOS.md): Detalhes do plano Grátis permanente (R$ 0, sem cartão, até 3 resultados/busca, 2 usos/5h de buscar_fundamentacao, estilo padrão e aviso automático pela IA ao atingir o limite), Essencial (R$ 29,90/mês, 5 estilos próprios inclusive via PDF, ferramentas estratégicas, adiantamento de janela, até 8 resultados/busca e memória de até 100 anotações), Profissional (R$ 69,90/mês, 20 estilos inclusive via PDF, até 15 resultados/busca e memória de 5.000 anotações) e Escritório.
+- [Visão Geral e Início Rápido](./README.md): Definição do Elden, arquitetura de conexão remota via MCP (https://elden.com.br/mcp), modos Normal e Flash, benchmark jurídico Elden 1.2 e tabela de compatibilidade.
+- [Planos, Preços e Comparativo de Mercado](./PLANOS.md): Detalhes do plano Grátis permanente (R$ 0, sem cartão, Elden 1.2 Flash, até 3 resultados/busca, 2 usos/5h de buscar_fundamentacao, estilo padrão e aviso automático pela IA ao atingir o limite), Essencial (R$ 29,90/mês, Normal + Flash em meia cota, 5 estilos próprios inclusive via PDF, ferramentas estratégicas, adiantamento de janela, até 8 resultados/busca e memória de até 100 anotações), Profissional (R$ 69,90/mês, Normal + Flash em meia cota, 20 estilos inclusive via PDF, até 15 resultados/busca e memória de 5.000 anotações) e Escritório, além do cancelamento online em `/conta`.
 - [Guia de Conexão (Claude, ChatGPT e Gemini)](./CONECTAR.md): Passo a passo de autenticação OAuth no endpoint https://elden.com.br/mcp, destacando compatibilidade gratuita imediata no Claude e restrições da OpenAI no ChatGPT (Pro, Business, Enterprise e Edu na web).
 - [Privacidade, LGPD e Conformidade OAB/CNJ](./PRIVACIDADE-LGPD.md): Política de minimização de dados (não requer envio de autos integrais), identificação do controlador LGPD e alinhamento à Recomendação CFOAB nº 001/2024 e Resolução CNJ nº 615/2025.
+
+## Benchmark Jurídico (Elden 1.2)
+Avaliação cega em decisões judiciais e legislação brasileira (precisão MRR@10 média em 50 mil acórdãos, 12,3 mil artigos de lei e 1.431 consultas; velocidade medida na mesma GPU dedicada):
+- Elden 1.2: 64,63% de precisão · 79,20% Top 10 (582,4s)
+- Elden 1.2 Flash: 62,39% de precisão · 78,17% Top 10 (200,2s · 6,6x mais rápido que Qwen3-4B)
+- Qwen3-Embedding-4B: 52,05% (1.312,8s)
+- pplx-embed-v1-0.6b: 51,99% (754,6s)
+- Qwen3-Embedding-8B: 50,47% (excede memória da GPU)
+- BAAI/bge-m3: 46,16% (125,2s)
+- multilingual-e5-large: 44,36% (113,2s)
+- Amazon Titan v2: 42,40% (API externa)
 
 ## Configuração Técnica e Versão em Inglês
 - [Manifesto MCP Registry (server.json)](./server.json): Metadados oficiais de servidor MCP remoto para indexação em diretórios e registries.
@@ -16,9 +27,9 @@
 - [English Documentation (README.en.md)](./README.en.md): English summary for international MCP directories and legal teams.
 
 ## Site Oficial (elden.com.br)
-- [Página Inicial do Elden](https://elden.com.br/): Apresentação comercial, contador atualizado do acervo jurídico e acesso rápido aos planos.
-- [Planos e Preços](https://elden.com.br/planos): Detalhamento dos planos Grátis permanente, Essencial, Profissional e Escritório com garantia de 7 dias.
-- [Benchmark Elden](https://elden.com.br/benchmark): Avaliações históricas com seus respectivos recortes e metodologias.
+- [Página Inicial do Elden](https://elden.com.br/): Apresentação comercial, contador atualizado do acervo jurídico, benchmark e acesso rápido aos planos.
+- [Planos e Preços](https://elden.com.br/planos): Detalhamento dos planos Grátis permanente, Essencial, Profissional e Escritório com garantia de 7 dias e cancelamento online.
+- [Benchmark Elden 1.2](https://elden.com.br/benchmark): Resultados comparativos completos em acórdãos, 20 áreas do Direito, legislação, Top 10 e velocidade na mesma GPU.
 - [Criar Conta e Conectar](https://elden.com.br/criar-conta): Fluxo de onboarding OAuth gratuito (sem cartão) com botão de 1 clique para Claude.
 - [Blog Jurídico e Técnico](https://elden.com.br/blog/): Artigos sobre jurisprudência inventada por IA, multas processuais, Recomendação OAB 001/2024 e Resolução CNJ 615/2025.
 - [Termos de Uso](https://elden.com.br/termos) e [Política de Privacidade](https://elden.com.br/privacidade): Documentos legais e de conformidade LGPD.

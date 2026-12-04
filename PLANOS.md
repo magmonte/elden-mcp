@@ -4,15 +4,16 @@
 
 ---
 
-## 1. Estrutura Completa de Planos (Stripe · Sem Fidelidade)
+## 1. Estrutura Completa de Planos (Sem Fidelidade)
 
-Todos os planos pagos são mensais, sem multa de cancelamento, com garantia legal de **7 dias para reembolso integral** (art. 49 do CDC).
+Todos os planos pagos são mensais, sem multa de cancelamento, com gestão direta e **cancelamento online em [`elden.com.br/conta`](https://elden.com.br/conta)** — garantia legal de **7 dias para reembolso integral** (art. 49 do CDC) ou encerramento da recorrência mantendo o acesso até o fim do ciclo vigente.
 
 | Recurso | Grátis (Permanente) | Essencial | Profissional | Escritório |
 | :--- | :--- | :--- | :--- | :--- |
 | **Preço** | **R$ 0 / mês** | **R$ 29,90 / mês** | **R$ 69,90 / mês** | **Sob consulta** |
-| **Expiração** | **Não expira nunca** | Mensal (cancela quando quiser) | Mensal (cancela quando quiser) | Contrato B2B |
-| **Cartão de crédito para começar** | **Não exige** | Sim (Stripe) | Sim (Stripe) | Sob consulta |
+| **Expiração** | **Não expira nunca** | Mensal (cancela online em `/conta`) | Mensal (cancela online em `/conta`) | Contrato B2B |
+| **Cartão de crédito para começar** | **Não exige** | Sim | Sim | Sob consulta |
+| **Modelos de busca jurídica** | **Elden 1.2 Flash** (triagem rápida) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota) | **Elden 1.2 Normal** + **Flash** (metade da cota) |
 | **Leis, súmulas, temas e ementas** | Sim (até **3 resultados por busca**) | Sim (até **8 resultados por busca**) | **5× o uso do Essencial** (até **15 por busca**) | Uso em equipe (até **15 por busca**) |
 | **Super-ferramenta `buscar_fundamentacao`** | Degustação (**2 usos a cada 5h**, 3 por eixo) | **Liberada** (4 por eixo, dentro da cota) | **Liberada** (6 por eixo, dentro da cota) | **Liberada** (6 por eixo) |
 | **Ferramentas estratégicas e verificação literal** (`dossie_precedente`, `pesquisar_questao`, `conferir_transcricao`) | Não | **Sim** | **Sim** | **Sim** |
@@ -44,17 +45,18 @@ Projetos abertos comunitários são ótimas iniciativas educacionais, mas costum
 | Critério | Elden (Plano Grátis Permanente) | Repositórios comunitários estáticos |
 | :--- | :--- | :--- |
 | **Custo** | **R$ 0 / mês** (sem cartão, não expira) | R$ 0 (código aberto) |
-| **Tamanho do acervo** | **Mais de 20 milhões de acórdãos** (STF, STJ, TJs, TRFs via DJEN + Planalto) | Geralmente alguns milhares de acórdãos em *snapshot* |
+| **Tamanho do acervo** | **Mais de 50 milhões de registros reunidos** (STF, STJ, TJs, TRFs via DJEN + Planalto) | Geralmente alguns milhares de acórdãos em *snapshot* |
 | **Atualização** | **Contínua e automática** | Manual / dependente de novo *snapshot* |
-| **Inteligência de busca** | **1ª geração de IAs próprias** (rerank próprio em operação + embedding jurídico em desenvolvimento) | Busca básica / genérica |
+| **Inteligência de busca** | **Modelos jurídicos próprios** (**Elden 1.2** e **Elden 1.2 Flash**, líderes no benchmark jurídico brasileiro) | Busca básica / genérica |
 | **Manutenção e suporte** | **Pronto em 2 min via OAuth** + revisão e **suporte humano** | Configuração e manutenção por conta do usuário |
 
 ---
 
 ## 3. Perguntas Frequentes sobre os Planos
 
-* **Posso usar o Elden grátis para sempre?** Sim. Não há bloqueio após 7 ou 14 dias. Os limites são renovados em **janelas de 5 horas e ciclos semanais**, com até 3 resultados por busca e até 2 usos da super-ferramenta `buscar_fundamentacao` a cada 5 horas; quando o limite gratuito é atingido, a própria IA avisa o advogado o horário de renovação. Cada ementa retornada acompanha o link oficial do tribunal para conferência na fonte antes de protocolar.
+* **Posso usar o Elden grátis para sempre?** Sim. Não há bloqueio após 7 ou 14 dias. O acesso gratuito usa o **Elden 1.2 Flash** com limites renovados em **janelas de 5 horas e ciclos semanais**, com até 3 resultados por busca e até 2 usos da super-ferramenta `buscar_fundamentacao` a cada 5 horas; quando o limite gratuito é atingido, a própria IA avisa o advogado o horário de renovação. Cada ementa retornada acompanha o link oficial do tribunal para conferência na fonte antes de protocolar.
+* **Qual a diferença entre Elden 1.2 Normal e Flash nos planos pagos?** Nos planos pagos, o **Elden 1.2 Normal** oferece precisão máxima na busca e é exclusivo dos assinantes, enquanto o **Elden 1.2 Flash** permite triagem rápida consumindo apenas **metade da cota (`0,5×`)** por consulta.
 * **E se eu precisar de mais volume em um dia ou mês específico?** Nos planos pagos (**Essencial** e **Profissional**), o sistema conta com opção de **adiantamento de limite** na janela de 5 horas para picos de trabalho, além de **políticas de revisão e suporte humano**.
 * **Como funciona a memória no plano Essencial?** O plano Essencial já inclui **memória entre conversas com até 100 anotações** — e o **Profissional** amplia essa capacidade para até **5.000 anotações**.
 * **Preciso pagar o Claude para usar o Elden?** Não. O Claude da Anthropic aceita conectores MCP remotos inclusive no plano gratuito.
-* **E se eu assinar o Essencial ou Profissional e não gostar?** Cancelamento em 1 clique sem fidelidade, além de garantia de reembolso integral em até 7 dias (art. 49 do CDC).
+* **Como funciona o cancelamento?** Diretamente pelo painel em [`elden.com.br/conta`](https://elden.com.br/conta): dentro de 7 dias da contratação há reembolso integral (art. 49 do CDC); após esse prazo, o cancelamento encerra as próximas cobranças e mantém seu acesso pago até o fim do ciclo atual.

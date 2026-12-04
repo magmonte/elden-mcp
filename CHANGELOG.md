@@ -4,6 +4,15 @@ Registro público de evolução do serviço MCP, acervo jurídico, modelos próp
 
 ---
 
+## [v2.2.0] — 2026-12-04
+### Benchmark Elden 1.2, Flash em Meia Cota e Gestão Online da Assinatura
+
+- **Benchmark comparativo do Elden 1.2 e Elden 1.2 Flash:** Em avaliação cega com **50.000 acórdãos**, **12.310 artigos de lei federal** e **1.431 consultas jurídicas**, o **Elden 1.2** alcançou **`64,63%` de precisão média (`MRR@10`)** e **`79,20%` no Top 10** (`+12,6 pp` acima do melhor modelo aberto testado), enquanto o **Elden 1.2 Flash** atingiu **`62,39%`** (`78,17%` no Top 10) sendo **`6,6×` mais rápido** que o `Qwen3-Embedding-4B` na mesma GPU dedicada (`200,2 s` contra `1.312,8 s`).
+- **Elden 1.2 Normal exclusivo para planos pagos e Flash com metade da cota:** O modo **Normal** (`modo="normal"`) passa a ser exclusivo dos planos **Essencial**, **Profissional** e **Escritório**; o modo **Flash** (`modo="flash"`) permanece liberado em todos os planos (inclusive no **Grátis** e acesso sem cadastro) e consome apenas **metade da cota (`0,5×`)** nos planos pagos.
+- **Cancelamento online em `/conta`:** Assinantes agora podem gerenciar e cancelar sua assinatura diretamente pelo painel em [`elden.com.br/conta`](https://elden.com.br/conta), com reembolso integral automático nos primeiros 7 dias (art. 49 do CDC) ou encerramento da cobrança recorrente mantendo o acesso até o fim do período já pago.
+
+---
+
 ## [v2.1.0] — 2026-12-02
 ### Elden 1.2
 
