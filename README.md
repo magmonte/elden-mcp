@@ -13,28 +13,47 @@ O **Elden** é um conector remoto para pesquisar legislação e jurisprudência 
 
 ## Elden 1.2
 
-O acervo reunido pelo Elden passa de **50 milhões de registros**. A vetorização, que prepara os registros para a busca semântica, segue em andamento para parte do acervo.
+O acervo reunido pelo Elden passa de **50 milhões de registros**. A preparação do acervo para busca inteligente segue em andamento para parte da coleção.
 
-- **Normal (`modo="normal"`)** é o padrão em `pesquisa_juridica` e `buscar_fundamentacao`. Apresenta resultados mais precisos e entrega mais do que é necessário.
-- **Flash (`modo="flash"`)** é a opção rápida para fazer uma triagem inicial.
-- **Fundamentação jurídica** reúne legislação, súmulas, temas e precedentes. Quando disponíveis, o panorama destaca julgados locais e contrários.
+- **Elden 1.2 — Normal (`modo="normal"`)** entrega precisão máxima para fundamentar teses e é exclusivo dos planos pagos (**Essencial**, **Profissional** e **Escritório**).
+- **Elden 1.2 Flash (`modo="flash"`)** é a opção rápida para triagem inicial em grandes acervos, disponível em todos os planos (inclusive **Grátis** e acesso sem cadastro) e consumindo **metade da cota (`0,5×`)** nos planos pagos.
+- **Fundamentação jurídica** reúne legislação, súmulas, temas e precedentes verificados. Quando disponíveis, o panorama destaca julgados locais e contrários.
 
 As novidades desta etapa estão no [changelog](./CHANGELOG.md). Para ver o histórico de releases do repositório público, consulte [Releases](https://github.com/magmonte/elden-mcp/releases).
 
 ---
 
+## Benchmark jurídico (Elden 1.2 e Elden 1.2 Flash)
+
+Comparação cega usando exatamente as mesmas consultas e documentos (**50.000 acórdãos**, **12.310 artigos de lei federal** e **1.431 consultas jurídicas**), com medição de velocidade em fatia congelada (`5.000` acórdãos, `1.000` artigos e `273` consultas) na **mesma GPU dedicada**:
+
+| Modelo | Precisão Geral (MRR@10) | Acerto no Top 10 | Velocidade (mesma GPU) |
+| :--- | :---: | :---: | :---: |
+| **Elden 1.2** | **64,63%** | **79,20%** | 582,4 s |
+| **Elden 1.2 Flash** | **62,39%** | **78,17%** | **200,2 s** (`6,6×` vs Qwen3-4B) |
+| `Qwen3-Embedding-4B` | 52,05% | 69,72% | 1.312,8 s |
+| `pplx-embed-v1-0.6b` | 51,99% | 71,04% | 754,6 s |
+| `Qwen3-Embedding-8B` | 50,47% | 69,10% | Excede memória da GPU |
+| `BAAI/bge-m3` | 46,16% | 63,65% | 125,2 s |
+| `multilingual-e5-large` | 44,36% | 60,70% | 113,2 s |
+| `Amazon Titan v2` | 42,40% | 60,58% | API externa |
+
+Veja os detalhes por categoria (Acórdãos T1, 20 áreas do Direito T2 e Legislação) em [elden.com.br/benchmark](https://elden.com.br/benchmark).
+
+---
+
 ## O plano gratuito do Elden é um teste temporário?
 
-**Não. O plano Grátis do Elden (R$ 0, sem cartão de crédito) não é um *trial* e não expira nunca.** Ele foi estruturado para uso real contínuo no dia a dia da advocacia, com franquia renovada automaticamente em **janelas de 5 horas e limite semanal**.
+**Não. O plano Grátis do Elden (R$ 0, sem cartão de crédito) não é um *trial* e não expira nunca.** Ele foi estruturado para uso real contínuo no dia a dia da advocacia, com busca via **Elden 1.2 Flash** e franquia renovada automaticamente em **janelas de 5 horas e limite semanal**.
 
-Se o advogado quiser permanecer indefinidamente no plano gratuito para consultar leis, súmulas, temas e ementas dos acórdãos (até 3 resultados por busca e degustação de 2 usos de `buscar_fundamentacao` a cada 5 horas) usando o estilo forense padrão de peça, ele pode fazê-lo sem cobrança e sem prazo de validade (cada ementa já traz o **link oficial do tribunal** para consulta direta ao inteiro teor na fonte antes de protocolar). Os planos pagos existem para quem precisa do **inteiro teor das decisões e conferência literal de citações (`conferir_transcricao`, `dossie_precedente`, `pesquisar_questao`)**, **criação e edição de estilos próprios de escrita**, **busca profunda (8 a 15 resultados por eixo)**, **adiantamento de limite** em picos de demanda e **memória processual entre conversas**.
+Se o advogado quiser permanecer indefinidamente no plano gratuito para consultar leis, súmulas, temas e ementas dos acórdãos (até 3 resultados por busca e degustação de 2 usos de `buscar_fundamentacao` a cada 5 horas) usando o estilo forense padrão de peça, ele pode fazê-lo sem cobrança e sem prazo de validade (cada ementa já traz o **link oficial do tribunal** para consulta direta ao inteiro teor na fonte antes de protocolar). Os planos pagos liberam o **Elden 1.2 Normal** (precisão máxima), o **Flash consumindo metade da cota**, o **inteiro teor das decisões e conferência literal de citações (`conferir_transcricao`, `dossie_precedente`, `pesquisar_questao`)**, **criação e edição de estilos próprios de escrita**, **busca profunda (8 a 15 resultados por eixo)**, **adiantamento de limite** em picos de demanda e **memória processual entre conversas**, com cancelamento online em [elden.com.br/conta](https://elden.com.br/conta).
 
 | Plano | Preço | Expiração / Cartão | Principais entregas |
 | :--- | :--- | :--- | :--- |
-| **Grátis** | **R$ 0 / mês** | **Não expira nunca** · Sem cartão | Até **3 resultados por busca**; degustação de **`buscar_fundamentacao` (2 usos / 5h)**; estilo forense padrão (somente leitura); histórico de **7 dias**; janelas de 5h e semanais (a própria IA avisa ao bater o limite). |
-| **Essencial** | **R$ 29,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **`buscar_fundamentacao` liberado**, `dossie_precedente`, `pesquisar_questao` e `conferir_transcricao`; até **8 resultados/busca**; adiantamento de limite; **5 estilos de escrita próprios** (criar/editar, inclusive a partir de PDF seu); **memória entre conversas (até 100 anotações)**; histórico de **30 dias**. |
-| **Profissional** | **R$ 69,90 / mês** | Mensal · Garantia de 7 dias (CDC) | Todas as ferramentas sem trava e até **15 resultados/busca**; **5× o uso do Essencial**; adiantamento de limite e prioridade máxima; **memória ampla (até 5.000 anotações)**; **20 estilos de escrita próprios** (inclusive a partir de PDF seu); histórico de **12 meses**. |
-| **Escritório** | Sob consulta | B2B · Gestão por administrador | Memória compartilhada (até 20.000 anotações), até 50 estilos da banca e gerenciamento de membros pelo administrador. |
+| **Grátis** | **R$ 0 / mês** | **Não expira nunca** · Sem cartão | **Elden 1.2 Flash**; até **3 resultados por busca**; degustação de **`buscar_fundamentacao` (2 usos / 5h)**; estilo forense padrão (somente leitura); histórico de **7 dias**; janelas de 5h e semanais (a própria IA avisa ao bater o limite). |
+| **Essencial** | **R$ 29,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal** (máxima precisão) + **Flash** (metade da cota); **`buscar_fundamentacao` liberado**, `dossie_precedente`, `pesquisar_questao` e `conferir_transcricao`; até **8 resultados/busca**; adiantamento de limite; **5 estilos de escrita próprios** (criar/editar, inclusive a partir de PDF seu); **memória entre conversas (até 100 anotações)**; histórico de **30 dias**. |
+| **Profissional** | **R$ 69,90 / mês** | Mensal · Garantia de 7 dias (CDC) | **Elden 1.2 Normal** + **Flash** (metade da cota); todas as ferramentas sem trava e até **15 resultados/busca**; **5× o uso do Essencial**; adiantamento de limite e prioridade máxima; **memória ampla (até 5.000 anotações)**; **20 estilos de escrita próprios** (inclusive a partir de PDF seu); histórico de **12 meses**. |
+| **Escritório** | Sob consulta | B2B · Gestão por administrador | **Elden 1.2 Normal** + **Flash** (metade da cota); memória compartilhada (até 20.000 anotações), até 50 estilos da banca e gerenciamento de membros pelo administrador. |
 
 > Veja o comparativo completo frente ao Jusbrasil (Jus IA), Jurídico AI, JurisHand e Turivius em [PLANOS.md](./PLANOS.md).
 
@@ -42,7 +61,7 @@ Se o advogado quiser permanecer indefinidamente no plano gratuito para consultar
 
 ## Como conectar o Elden no Claude, ChatGPT e outras IAs?
 
-Você pode começar **imediatamente sem login ou cadastro** apontando seu cliente MCP para `https://elden.com.br/mcp` (pesquisa jurídica pública liberada com limite de até **1.000 consultas/dia por IP**, `30/min` e `1/s`), ou criar uma conta e conectar por **OAuth** (Google ou e-mail). Estilos próprios e memória entre conversas estão nos planos pagos.
+Você pode começar **imediatamente sem login ou cadastro** apontando seu cliente MCP para `https://elden.com.br/mcp` (pesquisa jurídica pública com **Elden 1.2 Flash** liberada até **1.000 consultas/dia por IP**, `30/min` e `1/s`), ou criar uma conta e conectar por **OAuth** (Google ou e-mail). Estilos próprios, **Elden 1.2 Normal** e memória entre conversas estão nos planos pagos.
 
 | Plataforma de IA | Planos compatíveis com o Elden | Como conectar | Observação transparente |
 | :--- | :--- | :--- | :--- |
@@ -84,7 +103,7 @@ Mais detalhes técnicos e regulatórios (OAB / CNJ / LGPD) em [SECURITY.md](./SE
 
 Recursos públicos curados para avaliar o conector MCP do Elden, comparar planos e consultar guias técnicos e regulatórios sobre IA jurídica no Brasil:
 
-* **Páginas principais:** [Planos e Preços](https://elden.com.br/planos) · [Benchmark jurídico histórico](https://elden.com.br/benchmark) · [Blog Técnico e Jurídico](https://elden.com.br/blog/)
+* **Páginas principais:** [Planos e Preços](https://elden.com.br/planos) · [Benchmark jurídico Elden 1.2](https://elden.com.br/benchmark) · [Blog Técnico e Jurídico](https://elden.com.br/blog/)
 * **Artigos publicados:**
   * [Gemini 4 Neon no Direito e na advocacia: preços, desempenho e comparativo com GPT-6.2 e Claude 5](https://elden.com.br/blog/gemini-4-neon-no-direito-e-na-advocacia/)
   * [GPT-6.2 Astra e GPT-6.2 Sol: o que muda no preço, no desempenho e no uso pela advocacia brasileira](https://elden.com.br/blog/gpt-6-2-astra-e-sol-lancamento-advocacia-brasileira/)
