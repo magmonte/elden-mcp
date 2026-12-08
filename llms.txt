@@ -1,55 +1,49 @@
-# Elden
+# Elden 1.2
 
-> O Elden é um conector MCP para pesquisa de legislação e jurisprudência brasileira. Em https://elden.com.br/mcp, `pesquisa_juridica` e `buscar_fundamentacao` contam com o **Elden 1.2 Normal** (máxima precisão, exclusivo dos planos pagos) e o **Elden 1.2 Flash** (opção rápida para triagem inicial, disponível em todos os planos e consumindo metade da cota nos planos pagos). Há pesquisa pública sem cadastro e plano Grátis permanente para quem cria conta; estilos próprios e memória entre conversas estão nos planos pagos, com cancelamento online em `/conta`.
+Conector MCP para pesquisa jurídica brasileira com fontes oficiais, integrado à IA que o advogado já utiliza. A revisão dos autos e das citações continua com o profissional.
 
-> O acervo reunido passa de 50 milhões de registros. A preparação inteligente do acervo segue em andamento para parte da coleção.
+## Cobertura em 08/12/2026
 
-## Documentação Principal
-- [Visão Geral e Início Rápido](./README.md): Definição do Elden, arquitetura de conexão remota via MCP (https://elden.com.br/mcp), modos Normal e Flash, benchmark jurídico Elden 1.2 e tabela de compatibilidade.
-- [Planos, Preços e Comparativo de Mercado](./PLANOS.md): Detalhes do plano Grátis permanente (R$ 0, sem cartão, Elden 1.2 Flash, até 3 resultados/busca, 2 usos/5h de buscar_fundamentacao, estilo padrão e aviso automático pela IA ao atingir o limite), Essencial (R$ 29,90/mês, Normal + Flash em meia cota, 5 estilos próprios inclusive via PDF, ferramentas estratégicas, adiantamento de janela, até 8 resultados/busca e memória de até 100 anotações), Profissional (R$ 69,90/mês, Normal + Flash em meia cota, 20 estilos inclusive via PDF, até 15 resultados/busca e memória de 5.000 anotações) e Escritório, além do cancelamento online em `/conta`.
-- [Guia de Conexão (Claude, ChatGPT e Gemini)](./CONECTAR.md): Passo a passo de autenticação OAuth no endpoint https://elden.com.br/mcp, destacando compatibilidade gratuita imediata no Claude e restrições da OpenAI no ChatGPT (Pro, Business, Enterprise e Edu na web).
-- [Privacidade, LGPD e Conformidade OAB/CNJ](./PRIVACIDADE-LGPD.md): Política de minimização de dados (não requer envio de autos integrais), identificação do controlador LGPD e alinhamento à Recomendação CFOAB nº 001/2024 e Resolução CNJ nº 615/2025.
+O Elden 1.2 reúne mais de 50.000.000 de registros jurídicos oficiais, em expansão contínua. O índice principal contém 13,0 milhões de decisões e ementas de 62 tribunais. O acervo de inteiro teor do DJEN reúne 32,3 milhões de publicações, de 2024 até 07/12/2026. Esses recortes não representam uma soma de documentos únicos nem garantem cobertura integral de cada tribunal.
 
-## Benchmark Jurídico (Elden 1.2)
-Avaliação cega em decisões judiciais e legislação brasileira (dezenas de milhares de acórdãos, leis e consultas na precisão MRR@10; velocidade medida no mesmo lote congelado com milhares de acórdãos e centenas de consultas):
-- Elden 1.2: 64,63% de precisão · 79,20% Top 10 (582,4s)
-- Elden 1.2 Flash: 62,39% de precisão · 78,17% Top 10 (200,2s · 6,6x mais rápido que Qwen3-4B)
-- Qwen3-Embedding-4B: 52,05% (1.312,8s)
-- pplx-embed-v1-0.6b: 51,99% (754,6s)
-- Qwen3-Embedding-8B: 50,47%
-- BAAI/bge-m3: 46,16% (125,2s)
-- multilingual-e5-large: 44,36% (113,2s)
-- Amazon Titan v2: 42,40% (62,5s via API)
+| Fonte ou grupo | Volume aproximado no índice principal | Recorte temporal |
+| --- | --- | --- |
+| STF | 804 mil decisões | Série histórica desde 1963 |
+| STJ | 732 mil decisões | Série consolidada a partir de 2021, além de precedentes históricos |
+| TST | 589 mil decisões | Desde dezembro de 2024 |
+| STM | Volume não discriminado neste recorte | Desde junho de 2025 |
+| 27 Tribunais de Justiça estaduais | 7,54 milhões de decisões | Desde 2023 |
+| 6 Tribunais Regionais Federais | 1,90 milhão de decisões | Desde maio de 2025 |
+| 24 Tribunais Regionais do Trabalho | 1,44 milhão de decisões | Desde maio de 2025 |
 
-## Configuração Técnica e Versão em Inglês
-- [Manifesto MCP Registry (server.json)](./server.json): Metadados oficiais de servidor MCP remoto para indexação em diretórios e registries.
-- [Configuração de Cliente MCP (mcp.json)](./mcp.json): Snippet JSON pronto para conectar clientes MCP ao endpoint https://elden.com.br/mcp.
-- [English Documentation (README.en.md)](./README.en.md): English summary for international MCP directories and legal teams.
+A legislação do Planalto abrange 100 principais diplomas federais, com 12.310 artigos: Constituição Federal, códigos e leis centrais. Há 5.484 enunciados oficiais: 63 Súmulas Vinculantes do STF, 736 Súmulas do STF, 676 do STJ, 458 do TST, 89 da TNU, 73 do TSE, 18 do STM, 1.501 Temas do STF, 1.472 do STJ e 398 da TNU.
 
-## Site Oficial (elden.com.br)
-- [Página Inicial do Elden](https://elden.com.br/): Apresentação comercial, contador atualizado do acervo jurídico, benchmark e acesso rápido aos planos.
-- [Planos e Preços](https://elden.com.br/planos): Detalhamento dos planos Grátis permanente, Essencial, Profissional e Escritório com garantia de 7 dias e cancelamento online.
-- [Benchmark Elden 1.2](https://elden.com.br/benchmark): Resultados comparativos completos em acórdãos, múltiplas áreas do Direito, legislação, Top 10 e velocidade no mesmo lote.
-- [Criar Conta e Conectar](https://elden.com.br/criar-conta): Fluxo de onboarding OAuth gratuito (sem cartão) com botão de 1 clique para Claude.
-- [Blog Jurídico e Técnico](https://elden.com.br/blog/): Artigos sobre jurisprudência inventada por IA, multas processuais, Recomendação OAB 001/2024 e Resolução CNJ 615/2025.
-- [Termos de Uso](https://elden.com.br/termos) e [Política de Privacidade](https://elden.com.br/privacidade): Documentos legais e de conformidade LGPD.
+O DJEN é coletado diariamente, com incorporação contínua de novas publicações à busca. Leis do Planalto e súmulas/temas são ressincronizados periodicamente com os portais oficiais. A data da coleta não é a data do julgamento. A ausência de resultado não comprova inexistência de uma decisão.
 
-## Artigos Publicados no Blog
-- [Gemini 4 Neon no Direito e na advocacia: preços, desempenho e comparativo com GPT-6.2 e Claude 5](https://elden.com.br/blog/gemini-4-neon-no-direito-e-na-advocacia/)
-- [GPT-6.2 Astra e GPT-6.2 Sol: o que muda no preço, no desempenho e no uso pela advocacia brasileira](https://elden.com.br/blog/gpt-6-2-astra-e-sol-lancamento-advocacia-brasileira/)
-- [MCP de jurisprudência brasileira para Claude e ChatGPT: guia prático para advogados](https://elden.com.br/blog/mcp-jurisprudencia-brasileira-para-claude-e-chatgpt/)
-- [Como conferir citação de acórdão com IA sem alucinação antes de protocolar](https://elden.com.br/blog/como-conferir-citacao-de-acordao-com-ia-sem-alucinacao/)
-- [Como pesquisar jurisprudência do STJ e STF no Claude grátis com fonte oficial](https://elden.com.br/blog/como-pesquisar-jurisprudencia-stj-stf-claude-gratis/)
-- [Famílias de IA em novembro de 2026: mapa técnico completo por provedor e projeções para a advocacia](https://elden.com.br/blog/familias-de-modelos-ia-novembro-2026/)
-- [Gemini 4 na advocacia: Carbon, Hydrogen, Argon e 3.8 Flash antes e depois do reajuste](https://elden.com.br/blog/gemini-4-na-advocacia-carbon-hydrogen-argon-flash/)
-- [Claude 5 na advocacia: Fable 5.2, Opus 5.5, Sonnet 5.5 e Haiku 5.5 comparados para o escritório](https://elden.com.br/blog/claude-5-na-advocacia-fable-opus-sonnet-haiku/)
-- [GPT-6 na advocacia: Astra, Sol, Terra, Luna e GPT-5.5 comparados em preço, contexto e uso no escritório](https://elden.com.br/blog/gpt-6-na-advocacia-astra-sol-terra-luna/)
-- [Meta Muse na advocacia: Wonder, Wonder Full, Spark 1.3, Ember e Spark Open em detalhe](https://elden.com.br/blog/meta-muse-na-advocacia-wonder-spark-ember/)
-- [DeepSeek, Kimi, GLM e MiniMax na advocacia: guia das IAs asiáticas de pesos abertos em novembro de 2026](https://elden.com.br/blog/ias-asiaticas-pesos-abertos-advocacia-deepseek-kimi-glm-minimax/)
-- [Qwen 4 chegou: o que muda na IA jurídica e o que esperar dos próximos anos](https://elden.com.br/blog/qwen-4-e-futuras-projecoes-ia-juridica/)
-- [Melhores modelos de IA para advocacia em novembro de 2026: Gemini 4, Muse Wonder, Claude 5.5, GPT-6, Kimi e DeepSeek com dados conferidos](https://elden.com.br/blog/melhores-modelos-ia-para-advocacia-2026/)
-- [Elden no GitHub: como funciona o plano gratuito permanente e por que ele não é um teste](https://elden.com.br/blog/elden-no-github-e-plano-gratis-permanente/)
-- [Além de citar acórdãos: como conectar sua IA ao ordenamento jurídico brasileiro](https://elden.com.br/blog/como-deixar-ia-mais-inteligente-em-direito-brasileiro/)
-- [Jurisprudência inventada por IA: o que os tribunais têm decidido](https://elden.com.br/blog/tribunais-e-citacoes-inventadas-por-ia/)
-- [OAB aprova recomendações sobre IA generativa na advocacia](https://elden.com.br/blog/oab-recomendacoes-para-uso-de-ia/)
-- [Resolução CNJ n. 615: IA no Judiciário e advocacia](https://elden.com.br/blog/cnj-resolucao-615-ia-no-judiciario/)
+Fonte e detalhamento: [Cobertura do Elden](https://elden.com.br/cobertura).
+
+## Modos, acesso e cotas
+
+Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elden 1.2 Flash atende à triagem rápida e às buscas em sequência, consumindo metade da capacidade do Normal para a mesma consulta.
+
+O acesso exige conta e autorização OAuth. O Grátis é permanente (R$ 0), sem cartão, e usa exclusivamente Flash. Essencial (R$ 29,90/mês), Profissional (R$ 69,90/mês) e Escritório (sob consulta) oferecem Normal + Flash, inteiro teor, memória entre conversas, estilos próprios e adiantamento de janela, com capacidade progressivamente ampliada conforme o plano. Pagamento por Mercado Pago, com cartão e Pix.
+
+As cotas são dinâmicas, baseadas no uso, em janelas móveis de 5 horas e 7 dias. Não há um número único fixo de pesquisas por janela: sínteses completas consomem mais capacidade que consultas pontuais de lei ou súmula. A conta mostra o uso dessas janelas em porcentagem.
+
+## Ferramentas públicas
+- `pesquisa_juridica`: pesquisa e confere legislação, súmulas, temas, decisões e publicações oficiais.
+- `buscar_fundamentacao`: reúne legislação e precedentes para uma tese.
+- `contexto_ler`: orientações, estilos, memória e uso do plano.
+- `contexto_gravar`: memória, estilos e feedback autorizado pelo usuário.
+
+## Links
+- [Criar conta gratuita](https://elden.com.br/criar-conta)
+- [Planos](https://elden.com.br/planos)
+- [Conectar](https://github.com/magmonte/elden-mcp/blob/main/CONECTAR.md)
+- [Documentação](https://github.com/magmonte/elden-mcp)
+- [Blog](https://elden.com.br/blog/)
+- [Benchmark](https://elden.com.br/benchmark)
+- [Privacidade](https://elden.com.br/privacidade)
+- [Termos](https://elden.com.br/termos)
+
+Elden V1.0 foi a geração inicial, lançada em novembro de 2026. A versão atual é Elden 1.2.
