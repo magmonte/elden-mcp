@@ -1,18 +1,20 @@
-# Guia de Conexão — Elden MCP (`https://elden.com.br/mcp`)
+# Conectar o Elden 1.2
 
-> **Resumo:** Você pode testar o Elden **imediatamente sem login** apenas adicionando a URL `https://elden.com.br/mcp` no seu cliente MCP (pesquisa jurídica pública com até **1.000 consultas/dia por IP**, `30/min` e `1/s`). Para usar o plano Grátis, crie uma conta e conecte via **OAuth** (Google ou link por e-mail). Estilos próprios e memória entre conversas estão nos planos pagos. **Caminho recomendado:** use no **Claude** (funciona em qualquer plano, inclusive o gratuito). No **ChatGPT**, conectores MCP personalizados funcionam em contas **Pro, Business, Enterprise e Edu na web**.
+O acesso ao Elden exige uma conta gratuita e autorização OAuth. O plano Grátis é permanente, sem cartão, e utiliza exclusivamente Elden 1.2 Flash. Nos planos pagos, você também pode usar Elden 1.2 Normal para máxima precisão.
 
-## 1. Claude (Web e Desktop — Recomendado, funciona no Plano Grátis)
-1. Acesse [elden.com.br/criar-conta](https://elden.com.br/criar-conta) e crie sua conta gratuita (sem cartão).
-2. Clique no botão de conexão direta com o **Claude** ou adicione o conector remoto `https://elden.com.br/mcp` nas configurações de conectores/integrações do Claude.
-3. Autorize via **OAuth** (Google ou e-mail) e pronto: pergunte sobre qualquer súmula, acórdão do STF/STJ ou lei.
+## Passo a passo
 
-## 2. Claude Code / Clientes MCP via Terminal ou JSON
-No Claude Code:
-```bash
-claude mcp add --transport http elden https://elden.com.br/mcp
-```
-Ou utilize o snippet em [`mcp.json`](./mcp.json):
+1. Crie a conta em [elden.com.br/criar-conta](https://elden.com.br/criar-conta), usando Google ou link por e-mail.
+2. No aplicativo da sua IA, abra a área de conectores MCP remotos e adicione `https://elden.com.br/mcp`.
+3. Conclua a autorização OAuth na página do Elden, conferindo a conta utilizada.
+4. Peça à IA para chamar `contexto_ler` no primeiro contato e pesquisar um tema com `pesquisa_juridica`.
+
+Claude, ChatGPT, Gemini, Cursor e outros clientes podem oferecer conectores MCP. Os menus e a disponibilidade variam por aplicativo, plano e ambiente. Se a opção não aparecer, confira a documentação do seu cliente; a assinatura da IA é independente do Elden.
+
+## Configuração de cliente
+
+O arquivo [mcp.json](mcp.json) contém a URL do conector. A configuração não substitui o login: o cliente precisa suportar autorização OAuth para serviços MCP remotos.
+
 ```json
 {
   "mcpServers": {
@@ -24,10 +26,14 @@ Ou utilize o snippet em [`mcp.json`](./mcp.json):
 }
 ```
 
-## 3. ChatGPT (OpenAI) — Atenção às Restrições da OpenAI
-- **Planos compatíveis:** **ChatGPT Pro, Business, Enterprise e Edu** na **versão web**.
-- **Não compatível:** Contas pessoais **Free** e **Plus**, e aplicativo móvel do ChatGPT (limitação da própria OpenAI para conectores MCP personalizados).
-- Se você usa ChatGPT Free ou Plus, utilize o **Claude gratuito** com o Elden — não há custo adicional.
+## O que a IA encontra
 
-## 4. Gemini (Google)
-Conectores MCP personalizados na web do Gemini ainda estão em fase de testes pelo Google. Caso enfrente instabilidade, utilize o Claude.
+A superfície pública oferece `pesquisa_juridica`, `buscar_fundamentacao`, `contexto_ler` e `contexto_gravar`. Use Normal para máxima precisão nos planos pagos ou Flash para triagem rápida. As cotas são dinâmicas, em janelas móveis de 5 horas e 7 dias; Flash consome metade da capacidade do Normal para a mesma consulta.
+
+Consulte [Cobertura](https://elden.com.br/cobertura) para os 62 tribunais, os recortes temporais, os 100 diplomas federais com 12.310 artigos e os 5.484 enunciados oficiais. DJEN é coletado diariamente; Planalto e súmulas/temas passam por ressincronização periódica.
+
+## Se a conexão falhar
+
+Confirme que a autorização OAuth foi concluída com a conta correta. Se necessário, reconecte pelo aplicativo. Não envie senhas ou credenciais em conversas. Suporte: contato@elden.com.br.
+
+[Planos](PLANOS.md) · [Privacidade](https://elden.com.br/privacidade) · [Site](https://elden.com.br/)
