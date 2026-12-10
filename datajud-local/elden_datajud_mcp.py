@@ -7,10 +7,10 @@ que roda 100% na máquina do usuário para consultar processos na API pública d
 DataJud (CNJ) usando a sua própria chave pública do CNJ.
 
 Uso:
-  export DATAJUD_API_KEY="cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw=="
+  # Defina DATAJUD_API_KEY no ambiente com a chave pública do CNJ.
   python3 elden_datajud_mcp.py
 
-Para jurisprudência comentada (20M+ acórdãos, ementas, súmulas e leis sem alucinação),
+Para pesquisar jurisprudência e legislação em 50M+ registros oficiais,
 conecte o servidor MCP remoto do Elden: https://elden.com.br/mcp
 """
 from __future__ import annotations
