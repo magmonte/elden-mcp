@@ -30,7 +30,7 @@ O arquivo [mcp.json](mcp.json) contém a URL do conector. A configuração não 
 
 A superfície pública oferece `pesquisa_juridica`, `buscar_fundamentacao`, `contexto_ler` e `contexto_gravar`. Use Normal para máxima precisão nos planos pagos ou Flash para triagem rápida. As cotas são dinâmicas, em janelas móveis de 5 horas e 7 dias; Flash consome metade da capacidade do Normal para a mesma consulta.
 
-Consulte [Cobertura](https://elden.com.br/cobertura) para os 62 tribunais, os recortes temporais, os 100 diplomas federais com 12.310 artigos e os 5.484 enunciados oficiais. DJEN é coletado diariamente; Planalto e súmulas/temas passam por ressincronização periódica.
+Consulte [Cobertura](https://elden.com.br/cobertura) para os tribunais, os recortes temporais, a legislação federal e os enunciados oficiais. DJEN é coletado diariamente; Planalto e súmulas/temas passam por ressincronização periódica.
 
 ## Se a conexão falhar
 

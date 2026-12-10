@@ -19,19 +19,19 @@ Create an account, add `https://elden.com.br/mcp` as a remote MCP connector, and
 
 ## Coverage as of December 8, 2026
 
-Elden brings together more than **50,000,000 official legal records**, with ongoing expansion. The main search collection includes **13.0 million decisions and case summaries from 62 courts**. The DJEN full-text collection includes **32.3 million publications**, covering 2024 through December 7, 2026. These collections are not an additive count of unique documents, and coverage is not complete for every court or period.
+Elden brings together **over 50 million official legal records**, with ongoing expansion. Research covers Brazilian court decisions and case summaries, and DJEN publications from 2024 through December 7, 2026. Coverage varies by source and period and is not guaranteed to be complete.
 
-| Court or group | Approximate decisions | Available series |
-| --- | --- | --- |
-| STF | 804 thousand | Historical series from 1963 |
-| STJ | 732 thousand | Consolidated series from 2021, plus historical precedents |
-| TST | 589 thousand | From December 2024 |
-| STM | Not separately reported in this snapshot | From June 2025 |
-| 27 state courts (TJs) | 7.54 million | From 2023 |
-| 6 federal regional courts (TRFs) | 1.90 million | From May 2025 |
-| 24 regional labor courts (TRTs) | 1.44 million | From May 2025 |
+| Court or group | Available series |
+| --- | --- |
+| STF | Historical series from 1963 |
+| STJ | Consolidated series from 2021, plus historical precedents |
+| TST | From December 2024 |
+| STM | From June 2025 |
+| state courts (TJs) | From 2023 |
+| federal regional courts (TRFs) | From May 2025 |
+| regional labor courts (TRTs) | From May 2025 |
 
-Federal legislation from Planalto covers **100 major statutes and codes, totaling 12,310 articles**, including the Constitution. There are **5,484 official legal summaries and themes**: 63 binding STF summaries, 736 STF summaries, 676 STJ, 458 TST, 89 TNU, 73 TSE and 18 STM summaries; plus 1,501 STF, 1,472 STJ and 398 TNU themes.
+Federal legislation from Planalto includes the Constitution, codes and major statutes. Research covers binding STF summaries; summaries from STF, STJ, TST, TNU, TSE and STM; and themes from STF, STJ and TNU.
 
 DJEN case law is collected daily and new publications are continuously made searchable. Planalto legislation and legal summaries/themes are periodically synchronized with official sources. Collection dates are distinct from judgment dates. No search result does not prove that a decision does not exist.
 
