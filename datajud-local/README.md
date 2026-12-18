@@ -4,7 +4,7 @@ Conector MCP leve em **Python puro (sem dependências externas)** para consultar
 
 > **Quando usar este módulo vs. o Elden Remoto (`https://elden.com.br/mcp`)?**
 > - **Este MCP local (`datajud-local`)** consulta **andamentos e metadados processuais por número CNJ** diretamente no CNJ (sem passar pelo servidor do Elden).
-> - **O servidor remoto [elden.com.br/mcp](https://elden.com.br)** pesquisa **ementas de acórdãos (20M+), súmulas, temas repetitivos e legislação federal (Planalto)** sem alucinações jurídicas.
+> - **O servidor remoto [elden.com.br/mcp](https://elden.com.br)** pesquisa **ementas de acórdãos, súmulas, temas repetitivos e legislação federal (Planalto)** em um acervo de **50M+ registros oficiais**. Confira as fontes antes de citar.
 
 ---
 

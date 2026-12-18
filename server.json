@@ -1,10 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "br.com.elden/jurisprudencia-mcp",
-  "title": "Elden 1.2 | Pesquisa jurídica brasileira (MCP)",
-  "description": "Elden 1.2: pesquisa jurídica com fontes oficiais, modos Normal e Flash e conta via OAuth.",
-  "version": "1.0.0",
+  "title": "Elden 1.2 | Pesquisa Jurídica Brasileira (MCP)",
+  "description": "50M+ registros oficiais (STF, STJ, DJEN, Planalto) para IA jurídica no Brasil. Grátis, OAuth.",
+  "version": "1.2.0",
   "websiteUrl": "https://elden.com.br",
+  "icons": [
+    {
+      "src": "https://elden.com.br/favicon-96x96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    },
+    {
+      "src": "https://elden.com.br/favicon-48x48.png",
+      "mimeType": "image/png",
+      "sizes": ["48x48"]
+    },
+    {
+      "src": "https://elden.com.br/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/magmonte/elden-mcp",
     "source": "github"

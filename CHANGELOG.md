@@ -16,24 +16,24 @@ Registro público de evolução do serviço MCP, acervo jurídico, modelos próp
 ## [v2.1.0] — 2026-12-02
 ### Elden 1.2
 
-- O acervo reunido passa de 50 milhões de registros, com vetorização em andamento para parte da coleção.
+- O acervo reunido passa a oferecer mais de 50 milhões de registros oficiais.
 - `pesquisa_juridica` e `buscar_fundamentacao` aceitam `modo="normal"` (padrão) e `modo="flash"`. O Normal apresenta resultados mais precisos e entrega mais do que é necessário; o Flash é a opção rápida para a triagem inicial.
 - O panorama de fundamentação organiza legislação, súmulas, temas e precedentes, incluindo julgados locais e contrários quando encontrados.
 
 ---
 
 ## [v2.0.0] — 2026-11-19
-### IAs Próprias Completas em Produção (Embedding + Rerank), Benchmarks e Patch de Precisão
-- **Arquitetura proprietária completa em produção:** Entra no ar o **modelo próprio de *embedding* jurídico do Elden**, operando em conjunto com o **modelo próprio de *rerank* jurídico** em dois estágios sobre mais de 11 milhões de acórdãos puros da base vetorial principal (dentro do acervo de 20M+ publicações oficiais), legislação federal, súmulas/temas vinculantes e doutrina.
-- **Desempenho comprovado contra referências abertas (benchmark caixa-preta em subcorpus congelado + 12.310 artigos de lei):**
-  - Pipeline completo (**Elden-Model + Reranker**) alcança **`58,76%` de MRR@10 médio** nos três eixos (**`53,41%`** em consultas reais `T1` com `R@10 = 86,08%`, **`47,27%`** multi-área `T2` e **`75,59%`** em legislação com `R@10 = 85,07%`), superando `Qwen3-Embedding-4B` (`52,05%`), `Qwen3-Embedding-8B` (`50,47%`), `BAAI/bge-m3` (`46,16%`) e `intfloat/multilingual-e5-large` (`44,36%`).
-  - Em **escala real (11+ milhões de acórdãos)**: **3× mais acerto no topo (`R@1`: `0,37% → 1,10%`)** e **+109% em `R@10`** (`4,03% → 8,42%`) frente à geração anterior com reordenação, recuperação inicial em **`43,5 ms` (p50)**, resposta completa em dois estágios em **`~1,47 s` (p50)** e **`100%` dos precedentes verificáveis** diretamente na base oficial.
+### Pesquisa jurídica, comparativos e melhorias de precisão
+- **Pesquisa jurídica ampliada:** resultados de jurisprudência, legislação federal, súmulas e temas vinculantes. O porte atual do acervo é 50M+ registros oficiais.
+- **Desempenho comprovado contra referências abertas (avaliação comparativa de jurisprudência e legislação):**
+  - O Elden alcança **`58,76%` de MRR@10 médio** nos três eixos (**`53,41%`** em consultas reais `T1` com `R@10 = 86,08%`, **`47,27%`** multi-área `T2` e **`75,59%`** em legislação com `R@10 = 85,07%`), superando `Qwen3-Embedding-4B` (`52,05%`), `Qwen3-Embedding-8B` (`50,47%`), `BAAI/bge-m3` (`46,16%`) e `intfloat/multilingual-e5-large` (`44,36%`).
+  - Na **avaliação de jurisprudência**: **3× mais acerto no topo (`R@1`: `0,37% → 1,10%`)** e **+109% em `R@10`** (`4,03% → 8,42%`) frente à geração anterior, com resposta em **`~1,47 s` (p50)** e **`100%` dos precedentes verificáveis** diretamente na base oficial.
 - **Patch v2.0 de precisão e UX jurídica (testes ao vivo):**
-  - **Ordenação de leis (`buscar_lei`):** corrigido bug crítico na chave de ordenação pós-rerank, devolvendo dispositivos processuais e materiais exatos ao topo (ex.: CPC art. 248 em citação postal com AR), além da correção ortográfica no rodapé de pertinência.
-  - **Súmulas e Temas:** busca vetorial aprimorada com reforço por itens numerados de súmulas/temas longos e calibragem do reordenador para destacar teses vinculantes aplicáveis (ex.: Tema 566 do STJ em prescrição intercorrente).
+  - **Ordenação de leis (`buscar_lei`):** corrigido bug crítico na chave de ordenação dos resultados, devolvendo dispositivos processuais e materiais exatos ao topo (ex.: CPC art. 248 em citação postal com AR), além da correção ortográfica no rodapé de pertinência.
+  - **Súmulas e Temas:** pesquisa aprimorada para destacar teses vinculantes aplicáveis (ex.: Tema 566 do STJ em prescrição intercorrente).
   - **Agrupamento e limpeza de enunciados:** temas com enunciado rigorosamente idêntico passam a ser agrupados em um único bloco (ex.: *Temas 1154 / 1241 do STJ*), com correção pontual de travessão (`—`).
   - **Prioridade para enunciados vigentes:** súmulas e teses canceladas/superadas deixam de ocupar vagas em buscas temáticas livres (salvo quando pedidas explicitamente), mantendo o alerta `⚠️ CANCELADA` na conferência direta por número (`verificar_citacao`).
-  - **Panorama de fundamentação (`buscar_fundamentacao`):** eliminada a duplicação de acórdãos entre os blocos de súmulas/temas e julgados nacionais, eliminada a contenção interna entre os eixos (preservando busca semântica completa em leis, súmulas e acórdãos) e ajustado o corte por caracteres para nunca exibir cabeçalho sem ementa.
+  - **Panorama de fundamentação (`buscar_fundamentacao`):** eliminada a duplicação de acórdãos entre os blocos de súmulas/temas e julgados nacionais, preservada a cobertura de leis, súmulas e acórdãos e ajustado o corte por caracteres para nunca exibir cabeçalho sem ementa.
 
 ---
 
@@ -50,7 +50,7 @@ Registro público de evolução do serviço MCP, acervo jurídico, modelos próp
 ## [v1.1.0] — 2026-11-16
 ### Produto, Acervo e IAs Próprias
 - **Acervo:** Expansão contínua das publicações dos tribunais brasileiros (STF, STJ, TJs, TRFs via DJEN) e legislação do Planalto.
-- **1ª Geração de IAs Próprias:** Operação com modelo próprio de *rerank* jurídico para ordenação por relevância jurídica e desenvolvimento ativo do modelo próprio de *embedding* jurídico para o vocabulário do Direito brasileiro.
+- **Pesquisa jurídica:** melhoria da pertinência dos resultados e da compreensão do vocabulário do Direito brasileiro.
 - **Limites e Planos:** Documentação pública detalhada do **Plano Grátis Permanente** (R$ 0, sem cartão, renovação em janelas de 5 horas e ciclos semanais), **adiantamento de limite** para picos de demanda e separação clara entre **histórico de pesquisas** (7 dias / 30 dias / 12 meses) e **memória entre conversas** (exclusiva dos planos Profissional e Escritório).
 
 ### Integrações e Ecossistema

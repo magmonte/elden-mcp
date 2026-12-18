@@ -11,7 +11,7 @@ O Grátis é permanente, custa R$ 0 e não exige cartão. Todos os acessos preci
 
 ## Modos, acesso e cotas
 
-Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elden 1.2 Flash atende à triagem rápida e às buscas em sequência, consumindo metade da capacidade do Normal para a mesma consulta.
+Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elden 1.2 Flash atende à triagem rápida e às buscas em sequência, com foco em agilidade e menor consumo de capacidade.
 
 O acesso exige conta e autorização OAuth. O Grátis é permanente (R$ 0), sem cartão, e usa exclusivamente Flash. Essencial (R$ 29,90/mês), Profissional (R$ 69,90/mês) e Escritório (sob consulta) oferecem Normal + Flash, inteiro teor, memória entre conversas, estilos próprios e adiantamento de janela, com capacidade progressivamente ampliada conforme o plano. Pagamento por Mercado Pago, com cartão e Pix.
 
