@@ -37,7 +37,7 @@ DJEN case law is collected daily and new publications are continuously made sear
 
 ## Modes and plans
 
-**Elden 1.2 Normal** offers maximum precision for legal analysis. **Elden 1.2 Flash** is designed for fast triage and consecutive searches, using half the capacity of Normal for the same query.
+**Elden 1.2 Normal** offers maximum precision for legal analysis. **Elden 1.2 Flash** is designed for fast triage and consecutive searches, focused on speed and lower capacity usage.
 
 | Plan | Price | Access |
 | --- | --- | --- |

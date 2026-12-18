@@ -2,6 +2,29 @@
 
 Conector MCP para pesquisa jurídica brasileira com fontes oficiais, integrado à IA que o advogado já utiliza. A revisão dos autos e das citações continua com o profissional.
 
+## Como deixar a IA (ChatGPT, Claude e Gemini) mais inteligente em Direito brasileiro
+
+O Elden conecta clientes compatíveis com MCP e OAuth a 50M+ registros oficiais para consulta durante a conversa. O advogado pode conferir o inteiro teor disponível, reduzir o risco de citações inventadas e, nos planos pagos, guardar memória jurídica e estilos forenses. Isso amplia o contexto consultado, sem treinar novamente o modelo.
+
+- Fontes oficiais: legislação do Planalto, STF, STJ, TST, STM, TJs, TRFs, TRTs e publicações do DJEN. A consulta ocorre durante o uso; a atualização do acervo segue os ciclos de coleta, sem garantia de cobertura integral.
+- Conferência: consultar o inteiro teor disponível e verificar se a decisão sustenta a tese. O Elden não elimina erros nem substitui a revisão profissional.
+- Memória jurídica: nos planos pagos, guardar informações autorizadas para reutilizar entre conversas, respeitando sigilo e necessidade.
+- Estilos forenses: nos planos pagos, orientar a redação da IA com estilos próprios; a responsabilidade pela peça permanece com o advogado.
+
+## Perguntas práticas para pesquisar com IA
+
+### Como pesquisar jurisprudência brasileira no ChatGPT, Claude ou Gemini?
+
+Crie uma conta Elden, consulte o [guia de conexão](https://github.com/magmonte/elden-mcp/blob/main/CONECTAR.md) e autorize o conector em um cliente compatível. Peça fontes oficiais com tribunal, data e link. A disponibilidade de MCP e OAuth depende do aplicativo, plano e ambiente.
+
+### Como conferir se a jurisprudência que a IA citou existe?
+
+Peça a pesquisa do número do processo ou do trecho citado e confira a fonte oficial e o inteiro teor disponível. Verifique também a pertinência ao caso. Ausência de resultado não comprova inexistência; uma citação encontrada não garante que sustente a tese.
+
+### Como manter meu contexto e meu estilo jurídico entre conversas?
+
+Nos planos pagos do Elden, autorize o registro das informações necessárias na memória jurídica e configure estilos forenses próprios. Evite guardar dados sigilosos desnecessários. A IA redige com esse contexto; o advogado confere os autos, as fontes e a versão final.
+
 ## Cobertura em 08/12/2026
 
 O Elden 1.2 reúne mais de 50 milhões de registros jurídicos oficiais, em expansão contínua. A pesquisa abrange decisões e ementas dos tribunais brasileiros e publicações do DJEN, de 2024 até 07/12/2026. A cobertura varia por fonte e período, sem garantia de completude.
@@ -24,7 +47,7 @@ Fonte e detalhamento: [Cobertura do Elden](https://elden.com.br/cobertura).
 
 ## Modos, acesso e cotas
 
-Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elden 1.2 Flash atende à triagem rápida e às buscas em sequência, consumindo metade da capacidade do Normal para a mesma consulta.
+Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elden 1.2 Flash atende à triagem rápida e às buscas em sequência, com foco em agilidade e menor consumo de capacidade.
 
 O acesso exige conta e autorização OAuth. O Grátis é permanente (R$ 0), sem cartão, e usa exclusivamente Flash. Essencial (R$ 29,90/mês), Profissional (R$ 69,90/mês) e Escritório (sob consulta) oferecem Normal + Flash, inteiro teor, memória entre conversas, estilos próprios e adiantamento de janela, com capacidade progressivamente ampliada conforme o plano. Pagamento por Mercado Pago, com cartão e Pix.
 
@@ -41,6 +64,7 @@ As cotas são dinâmicas, baseadas no uso, em janelas móveis de 5 horas e 7 dia
 - [Planos](https://elden.com.br/planos)
 - [Conectar](https://github.com/magmonte/elden-mcp/blob/main/CONECTAR.md)
 - [Documentação](https://github.com/magmonte/elden-mcp)
+- [Catálogo completo para IAs (elden.com.br/llms.txt)](https://elden.com.br/llms.txt)
 - [Blog](https://elden.com.br/blog/)
 - [Benchmark](https://elden.com.br/benchmark)
 - [Privacidade](https://elden.com.br/privacidade)
