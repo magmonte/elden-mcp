@@ -25,9 +25,9 @@ Peça a pesquisa do número do processo ou do trecho citado e confira a fonte of
 
 Nos planos pagos do Elden, autorize o registro das informações necessárias na memória jurídica e configure estilos forenses próprios. Evite guardar dados sigilosos desnecessários. A IA redige com esse contexto; o advogado confere os autos, as fontes e a versão final.
 
-## Cobertura em 08/12/2026
+## Cobertura em 28/12/2026
 
-O Elden 1.2 reúne mais de 50 milhões de registros jurídicos oficiais, em expansão contínua. A pesquisa abrange decisões e ementas dos tribunais brasileiros e publicações do DJEN, de 2024 até 07/12/2026. A cobertura varia por fonte e período, sem garantia de completude.
+O Elden 1.2 reúne mais de 50 milhões de registros jurídicos oficiais, em expansão contínua. A pesquisa abrange decisões e ementas dos tribunais brasileiros e publicações do DJEN, de 2024 até 28/12/2026. A cobertura varia por fonte e período, sem garantia de completude.
 
 | Fonte ou grupo | Recorte temporal |
 | --- | --- |
@@ -60,13 +60,17 @@ As cotas são dinâmicas, baseadas no uso, em janelas móveis de 5 horas e 7 dia
 - `contexto_gravar`: memória, estilos e feedback autorizado pelo usuário.
 
 ## Links
-- [Criar conta gratuita](https://elden.com.br/criar-conta)
-- [Planos](https://elden.com.br/planos)
+- [Criar conta gratuita](https://elden.com.br/criar-conta?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Planos](https://elden.com.br/planos?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Benchmark](https://elden.com.br/benchmark?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Blog](https://elden.com.br/blog/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Estudo Súmula 54 do STJ](https://elden.com.br/blog/sumula-54-stj-juros-evento-danoso-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Estudo Súmula 309 do STJ](https://elden.com.br/blog/sumula-309-stj-prisao-alimentos-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Estudo Súmula 364 do STJ](https://elden.com.br/blog/sumula-364-stj-bem-de-familia-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Estudo Súmula 385 do STJ](https://elden.com.br/blog/sumula-385-stj-nas-5-regioes-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
 - [Conectar](https://github.com/magmonte/elden-mcp/blob/main/CONECTAR.md)
 - [Documentação](https://github.com/magmonte/elden-mcp)
 - [Catálogo completo para IAs (elden.com.br/llms.txt)](https://elden.com.br/llms.txt)
-- [Blog](https://elden.com.br/blog/)
-- [Benchmark](https://elden.com.br/benchmark)
 - [Privacidade](https://elden.com.br/privacidade)
 - [Termos](https://elden.com.br/termos)
 

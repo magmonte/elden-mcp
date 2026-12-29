@@ -1,8 +1,8 @@
-# Elden 1.2 — Pesquisa jurídica brasileira na sua IA
+# Elden 1.2: Pesquisa jurídica brasileira na sua IA
 
 O Elden conecta assistentes compatíveis com MCP a legislação e jurisprudência oficiais brasileiras. Você pesquisa na IA que já utiliza e recebe fontes para conferir antes de citar. A revisão jurídica continua com o profissional.
 
-[Site](https://elden.com.br/) · [Criar conta grátis](https://elden.com.br/criar-conta) · [Cobertura](https://elden.com.br/cobertura) · [English](README.en.md)
+[Site](https://elden.com.br/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [Criar conta grátis](https://elden.com.br/criar-conta?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [Cobertura](https://elden.com.br/cobertura?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [Planos](https://elden.com.br/planos?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [Benchmark](https://elden.com.br/benchmark?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [Blog](https://elden.com.br/blog/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) · [English](README.en.md)
 
 ## Conectar
 
@@ -19,9 +19,9 @@ Veja o [guia de conexão](CONECTAR.md). A assinatura da sua IA é separada do El
 | `contexto_ler` | Orientações de uso, estilos, memória e uso do plano. |
 | `contexto_gravar` | Registro autorizado de memória, estilos e feedback. |
 
-## Cobertura em 08/12/2026
+## Cobertura em 28/12/2026
 
-O Elden 1.2 reúne mais de 50 milhões de registros jurídicos oficiais, em expansão contínua. A pesquisa abrange decisões e ementas dos tribunais brasileiros e publicações do DJEN, de 2024 até 07/12/2026. A cobertura varia por fonte e período, sem garantia de completude.
+O Elden 1.2 reúne mais de 50 milhões de registros jurídicos oficiais, em expansão contínua. A pesquisa abrange decisões e ementas dos tribunais brasileiros e publicações do DJEN, de 2024 até 28/12/2026. A cobertura varia por fonte e período, sem garantia de completude.
 
 | Fonte ou grupo | Recorte temporal |
 | --- | --- |
@@ -46,6 +46,15 @@ Elden 1.2 Normal oferece máxima precisão para fundamentar teses e peças. Elde
 O acesso exige conta e autorização OAuth. O Grátis é permanente (R$ 0), sem cartão, e usa exclusivamente Flash. Essencial (R$ 29,90/mês), Profissional (R$ 69,90/mês) e Escritório (sob consulta) oferecem Normal + Flash, inteiro teor, memória entre conversas, estilos próprios e adiantamento de janela, com capacidade progressivamente ampliada conforme o plano. Pagamento por Mercado Pago, com cartão e Pix.
 
 As cotas são dinâmicas, baseadas no uso, em janelas móveis de 5 horas e 7 dias. Não há um número único fixo de pesquisas por janela: sínteses completas consomem mais capacidade que consultas pontuais de lei ou súmula. A conta mostra o uso dessas janelas em porcentagem.
+
+## Estudos empíricos e guias
+
+- [Blog do Elden](https://elden.com.br/blog/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp): guias de pesquisa jurídica com IA e análises de jurisprudência
+- [Benchmark](https://elden.com.br/benchmark?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp) e [Planos](https://elden.com.br/planos?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Súmula 54 do STJ no Direito: juros do evento danoso](https://elden.com.br/blog/sumula-54-stj-juros-evento-danoso-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Súmula 309 do STJ nas 5 regiões: prisão civil por alimentos](https://elden.com.br/blog/sumula-309-stj-prisao-alimentos-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Súmula 364 do STJ nas 5 regiões: bem de família](https://elden.com.br/blog/sumula-364-stj-bem-de-familia-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
+- [Súmula 385 do STJ nas 5 regiões do Brasil](https://elden.com.br/blog/sumula-385-stj-nas-5-regioes-direito-advocacia/?utm_source=github&utm_medium=readme&utm_campaign=elden-mcp)
 
 ## Privacidade e responsabilidade
 
